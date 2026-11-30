@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29 23:28",
+ "generated_utc": "2026-11-30 00:22",
  "team_id": "2507254",
  "picks_from_gameweek": 12,
  "current_event": 12,
@@ -68,9 +68,9 @@
    "name": "Van Hecke",
    "team": "TOT",
    "pos": "DEF",
-   "price": 5.2,
+   "price": 5.3,
    "purchase": 5.1,
-   "selling": 5.1,
+   "selling": 5.2,
    "purchase_source": "transfer"
   },
   {
@@ -131,7 +131,7 @@
    "name": "Evanilson",
    "team": "BOU",
    "pos": "FWD",
-   "price": 6.6,
+   "price": 6.7,
    "purchase": 6.4,
    "selling": 6.5,
    "purchase_source": "transfer"
