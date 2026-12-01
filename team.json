@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-01 03:28",
+ "generated_utc": "2026-12-01 21:00",
  "team_id": "2507254",
- "picks_from_gameweek": 12,
- "current_event": 12,
- "next_deadline": "2026-12-01T18:30:00Z",
- "bank": 12.6,
- "bank_base_from_picks": 12.6,
- "gw_transfers_made": 4,
- "gw_transfer_cost": 12,
+ "picks_from_gameweek": 13,
+ "current_event": 13,
+ "next_deadline": "2026-12-05T11:00:00Z",
+ "bank": 14.5,
+ "bank_base_from_picks": 14.5,
+ "gw_transfers_made": 1,
+ "gw_transfer_cost": 0,
  "transfers_after_base_gw": [],
  "players": [
   {
@@ -74,6 +74,15 @@
    "purchase_source": "transfer"
   },
   {
+   "name": "Barnes",
+   "team": "NEW",
+   "pos": "MID",
+   "price": 6.1,
+   "purchase": 6.0,
+   "selling": 6.0,
+   "purchase_source": "transfer"
+  },
+  {
    "name": "Groß",
    "team": "BHA",
    "pos": "MID",
@@ -81,15 +90,6 @@
    "purchase": 5.5,
    "selling": 5.9,
    "purchase_source": "start_price"
-  },
-  {
-   "name": "Rogers",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 8.2,
-   "purchase": 7.6,
-   "selling": 7.9,
-   "purchase_source": "transfer"
   },
   {
    "name": "Rudoni",
