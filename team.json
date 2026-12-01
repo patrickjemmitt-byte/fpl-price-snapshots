@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30 23:32",
+ "generated_utc": "2026-12-01 00:45",
  "team_id": "2507254",
  "picks_from_gameweek": 12,
  "current_event": 12,
@@ -41,9 +41,9 @@
    "name": "Jacquet",
    "team": "LIV",
    "pos": "DEF",
-   "price": 5.1,
+   "price": 5.2,
    "purchase": 5.0,
-   "selling": 5.0,
+   "selling": 5.1,
    "purchase_source": "transfer"
   },
   {
@@ -86,7 +86,7 @@
    "name": "Rogers",
    "team": "CHE",
    "pos": "MID",
-   "price": 8.3,
+   "price": 8.2,
    "purchase": 7.6,
    "selling": 7.9,
    "purchase_source": "transfer"
@@ -104,7 +104,7 @@
    "name": "Tavernier",
    "team": "BOU",
    "pos": "MID",
-   "price": 6.8,
+   "price": 6.9,
    "purchase": 6.2,
    "selling": 6.5,
    "purchase_source": "transfer"
@@ -113,7 +113,7 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 7.6,
+   "price": 7.7,
    "purchase": 7.2,
    "selling": 7.4,
    "purchase_source": "transfer"
@@ -140,9 +140,9 @@
    "name": "Isak",
    "team": "LIV",
    "pos": "FWD",
-   "price": 9.4,
+   "price": 9.5,
    "purchase": 9.3,
-   "selling": 9.3,
+   "selling": 9.4,
    "purchase_source": "transfer"
   }
  ],
