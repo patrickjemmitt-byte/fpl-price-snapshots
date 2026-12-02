@@ -37,7 +37,12 @@ jobs:
           git add prices.md prices.json team.json
           if git diff --cached --quiet; then
             echo "No changes"
-          else
-            git commit -m "Update FPL price snapshot"
-            git push
+            exit 0
           fi
+          git commit -m "Update FPL price snapshot"
+          for i in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase -X theirs origin/main
+          done
+          exit 1
