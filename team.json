@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02 23:44",
+ "generated_utc": "2026-12-03 20:07",
  "team_id": "2507254",
  "picks_from_gameweek": 13,
  "current_event": 13,
@@ -77,9 +77,9 @@
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
-   "price": 6.1,
+   "price": 6.2,
    "purchase": 6.0,
-   "selling": 6.0,
+   "selling": 6.1,
    "purchase_source": "transfer"
   },
   {
@@ -113,9 +113,9 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 7.7,
+   "price": 7.8,
    "purchase": 7.2,
-   "selling": 7.4,
+   "selling": 7.5,
    "purchase_source": "transfer"
   },
   {
