@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03 20:07",
+ "generated_utc": "2026-12-04 02:15",
  "team_id": "2507254",
  "picks_from_gameweek": 13,
  "current_event": 13,
@@ -50,18 +50,18 @@
    "name": "Muharemović",
    "team": "LEE",
    "pos": "DEF",
-   "price": 5.2,
+   "price": 5.3,
    "purchase": 5.1,
-   "selling": 5.1,
+   "selling": 5.2,
    "purchase_source": "transfer"
   },
   {
    "name": "Silva",
    "team": "BOU",
    "pos": "DEF",
-   "price": 5.1,
+   "price": 5.2,
    "purchase": 5.0,
-   "selling": 5.0,
+   "selling": 5.1,
    "purchase_source": "transfer"
   },
   {
