@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-05 09:26",
+ "generated_utc": "2026-12-05 23:09",
  "team_id": "2507254",
- "picks_from_gameweek": 13,
- "current_event": 13,
- "next_deadline": "2026-12-05T11:00:00Z",
- "bank": 14.5,
- "bank_base_from_picks": 14.5,
+ "picks_from_gameweek": 14,
+ "current_event": 14,
+ "next_deadline": "2026-12-12T13:30:00Z",
+ "bank": 12.6,
+ "bank_base_from_picks": 12.6,
  "gw_transfers_made": 1,
  "gw_transfer_cost": 0,
  "transfers_after_base_gw": [],
@@ -83,13 +83,13 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Groß",
-   "team": "BHA",
+   "name": "Gibbs-White",
+   "team": "NFO",
    "pos": "MID",
-   "price": 6.4,
-   "purchase": 5.5,
-   "selling": 5.9,
-   "purchase_source": "start_price"
+   "price": 7.9,
+   "purchase": 7.8,
+   "selling": 7.8,
+   "purchase_source": "transfer"
   },
   {
    "name": "Rudoni",
