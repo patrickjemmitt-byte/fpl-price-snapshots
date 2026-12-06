@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05 23:09",
+ "generated_utc": "2026-12-06 04:03",
  "team_id": "2507254",
  "picks_from_gameweek": 14,
  "current_event": 14,
@@ -32,7 +32,7 @@
    "name": "De Cuyper",
    "team": "BHA",
    "pos": "DEF",
-   "price": 5.6,
+   "price": 5.7,
    "purchase": 5.0,
    "selling": 5.3,
    "purchase_source": "transfer"
@@ -77,9 +77,9 @@
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
-   "price": 6.3,
+   "price": 6.4,
    "purchase": 6.0,
-   "selling": 6.1,
+   "selling": 6.2,
    "purchase_source": "transfer"
   },
   {
@@ -95,9 +95,9 @@
    "name": "Rudoni",
    "team": "COV",
    "pos": "MID",
-   "price": 5.0,
+   "price": 5.1,
    "purchase": 4.9,
-   "selling": 4.9,
+   "selling": 5.0,
    "purchase_source": "transfer"
   },
   {
