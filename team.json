@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06 22:18",
+ "generated_utc": "2026-12-07 03:34",
  "team_id": "2507254",
  "picks_from_gameweek": 14,
  "current_event": 14,
@@ -113,16 +113,16 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 7.9,
+   "price": 8.0,
    "purchase": 7.2,
-   "selling": 7.5,
+   "selling": 7.6,
    "purchase_source": "transfer"
   },
   {
    "name": "Calvert-Lewin",
    "team": "LEE",
    "pos": "FWD",
-   "price": 6.2,
+   "price": 6.3,
    "purchase": 6.0,
    "selling": 6.1,
    "purchase_source": "transfer"
@@ -140,9 +140,9 @@
    "name": "Isak",
    "team": "LIV",
    "pos": "FWD",
-   "price": 9.5,
+   "price": 9.4,
    "purchase": 9.3,
-   "selling": 9.4,
+   "selling": 9.3,
    "purchase_source": "transfer"
   }
  ],
