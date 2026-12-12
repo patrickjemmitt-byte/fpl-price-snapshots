@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-12 08:01",
+ "generated_utc": "2026-12-12 15:48",
  "team_id": "2507254",
- "picks_from_gameweek": 14,
- "current_event": 14,
- "next_deadline": "2026-12-12T13:30:00Z",
- "bank": 12.6,
- "bank_base_from_picks": 12.6,
- "gw_transfers_made": 1,
- "gw_transfer_cost": 0,
+ "picks_from_gameweek": 15,
+ "current_event": 15,
+ "next_deadline": "2026-12-19T11:00:00Z",
+ "bank": 5.2,
+ "bank_base_from_picks": 5.2,
+ "gw_transfers_made": 4,
+ "gw_transfer_cost": 12,
  "transfers_after_base_gw": [],
  "players": [
   {
@@ -20,12 +20,12 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Trafford",
-   "team": "LEE",
+   "name": "Verbruggen",
+   "team": "BHA",
    "pos": "GKP",
-   "price": 5.2,
-   "purchase": 5.0,
-   "selling": 5.1,
+   "price": 4.9,
+   "purchase": 4.8,
+   "selling": 4.8,
    "purchase_source": "transfer"
   },
   {
@@ -56,15 +56,6 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Silva",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 5.2,
-   "purchase": 5.0,
-   "selling": 5.1,
-   "purchase_source": "transfer"
-  },
-  {
    "name": "Van Hecke",
    "team": "TOT",
    "pos": "DEF",
@@ -74,12 +65,30 @@
    "purchase_source": "transfer"
   },
   {
+   "name": "Vuskovic",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.5,
+   "purchase": 5.4,
+   "selling": 5.4,
+   "purchase_source": "transfer"
+  },
+  {
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
    "price": 6.4,
    "purchase": 6.0,
    "selling": 6.2,
+   "purchase_source": "transfer"
+  },
+  {
+   "name": "Cunha",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 7.8,
+   "purchase": 7.7,
+   "selling": 7.7,
    "purchase_source": "transfer"
   },
   {
@@ -98,15 +107,6 @@
    "price": 5.1,
    "purchase": 4.9,
    "selling": 5.0,
-   "purchase_source": "transfer"
-  },
-  {
-   "name": "Tavernier",
-   "team": "BOU",
-   "pos": "MID",
-   "price": 7.0,
-   "purchase": 6.2,
-   "selling": 6.6,
    "purchase_source": "transfer"
   },
   {
@@ -137,12 +137,12 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Isak",
-   "team": "LIV",
+   "name": "Haaland",
+   "team": "MCI",
    "pos": "FWD",
-   "price": 9.4,
-   "purchase": 9.3,
-   "selling": 9.3,
+   "price": 15.8,
+   "purchase": 15.7,
+   "selling": 15.7,
    "purchase_source": "transfer"
   }
  ],
