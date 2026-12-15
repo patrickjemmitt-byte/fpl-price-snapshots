@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14 22:17",
+ "generated_utc": "2026-12-15 15:53",
  "team_id": "2507254",
  "picks_from_gameweek": 15,
  "current_event": 15,
@@ -50,7 +50,7 @@
    "name": "Muharemović",
    "team": "LEE",
    "pos": "DEF",
-   "price": 5.3,
+   "price": 5.4,
    "purchase": 5.1,
    "selling": 5.2,
    "purchase_source": "transfer"
@@ -113,7 +113,7 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 8.0,
+   "price": 8.1,
    "purchase": 7.2,
    "selling": 7.6,
    "purchase_source": "transfer"
