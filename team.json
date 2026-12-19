@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18 22:24",
+ "generated_utc": "2026-12-19 01:26",
  "team_id": "2507254",
  "picks_from_gameweek": 15,
  "current_event": 15,
@@ -59,18 +59,18 @@
    "name": "Van Hecke",
    "team": "TOT",
    "pos": "DEF",
-   "price": 5.3,
+   "price": 5.2,
    "purchase": 5.1,
-   "selling": 5.2,
+   "selling": 5.1,
    "purchase_source": "transfer"
   },
   {
    "name": "Vuskovic",
    "team": "BHA",
    "pos": "DEF",
-   "price": 5.5,
+   "price": 5.6,
    "purchase": 5.4,
-   "selling": 5.4,
+   "selling": 5.5,
    "purchase_source": "transfer"
   },
   {
@@ -131,9 +131,9 @@
    "name": "Evanilson",
    "team": "BOU",
    "pos": "FWD",
-   "price": 6.7,
+   "price": 6.8,
    "purchase": 6.4,
-   "selling": 6.5,
+   "selling": 6.6,
    "purchase_source": "transfer"
   },
   {
