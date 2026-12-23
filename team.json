@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22 22:30",
+ "generated_utc": "2026-12-23 02:49",
  "team_id": "2507254",
  "picks_from_gameweek": 16,
  "current_event": 16,
@@ -41,9 +41,9 @@
    "name": "Hill",
    "team": "BOU",
    "pos": "DEF",
-   "price": 5.9,
+   "price": 6.0,
    "purchase": 5.8,
-   "selling": 5.8,
+   "selling": 5.9,
    "purchase_source": "transfer"
   },
   {
@@ -59,9 +59,9 @@
    "name": "Muharemović",
    "team": "LEE",
    "pos": "DEF",
-   "price": 5.4,
+   "price": 5.5,
    "purchase": 5.1,
-   "selling": 5.2,
+   "selling": 5.3,
    "purchase_source": "transfer"
   },
   {
@@ -77,9 +77,9 @@
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
-   "price": 6.5,
+   "price": 6.6,
    "purchase": 6.0,
-   "selling": 6.2,
+   "selling": 6.3,
    "purchase_source": "transfer"
   },
   {
@@ -104,9 +104,9 @@
    "name": "O.Dango",
    "team": "BRE",
    "pos": "MID",
-   "price": 6.3,
+   "price": 6.4,
    "purchase": 6.2,
-   "selling": 6.2,
+   "selling": 6.3,
    "purchase_source": "transfer"
   },
   {
@@ -122,7 +122,7 @@
    "name": "Evanilson",
    "team": "BOU",
    "pos": "FWD",
-   "price": 6.8,
+   "price": 6.7,
    "purchase": 6.7,
    "selling": 6.7,
    "purchase_source": "transfer"
@@ -140,9 +140,9 @@
    "name": "Thiago",
    "team": "BRE",
    "pos": "FWD",
-   "price": 7.8,
+   "price": 7.9,
    "purchase": 7.7,
-   "selling": 7.7,
+   "selling": 7.8,
    "purchase_source": "transfer"
   }
  ],
