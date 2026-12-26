@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-26 07:32",
+ "generated_utc": "2026-12-26 13:54",
  "team_id": "2507254",
- "picks_from_gameweek": 16,
- "current_event": 16,
- "next_deadline": "2026-12-26T11:00:00Z",
- "bank": 1.8,
- "bank_base_from_picks": 1.8,
+ "picks_from_gameweek": 17,
+ "current_event": 17,
+ "next_deadline": "2026-12-29T18:00:00Z",
+ "bank": 15.4,
+ "bank_base_from_picks": 15.4,
  "gw_transfers_made": 5,
  "gw_transfer_cost": 16,
  "transfers_after_base_gw": [],
@@ -74,6 +74,15 @@
    "purchase_source": "transfer"
   },
   {
+   "name": "Alysson",
+   "team": "AVL",
+   "pos": "MID",
+   "price": 5.1,
+   "purchase": 5.0,
+   "selling": 5.0,
+   "purchase_source": "transfer"
+  },
+  {
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
@@ -83,21 +92,12 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Cunha",
-   "team": "MUN",
+   "name": "Lewis-Potter",
+   "team": "BRE",
    "pos": "MID",
-   "price": 7.7,
-   "purchase": 7.7,
-   "selling": 7.7,
-   "purchase_source": "transfer"
-  },
-  {
-   "name": "Gibbs-White",
-   "team": "NFO",
-   "pos": "MID",
-   "price": 8.0,
-   "purchase": 7.8,
-   "selling": 7.9,
+   "price": 5.7,
+   "purchase": 5.6,
+   "selling": 5.6,
    "purchase_source": "transfer"
   },
   {
@@ -119,21 +119,21 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Evanilson",
-   "team": "BOU",
+   "name": "Calvert-Lewin",
+   "team": "LEE",
    "pos": "FWD",
-   "price": 6.7,
-   "purchase": 6.7,
-   "selling": 6.7,
+   "price": 6.5,
+   "purchase": 6.4,
+   "selling": 6.4,
    "purchase_source": "transfer"
   },
   {
-   "name": "Haaland",
-   "team": "MCI",
+   "name": "João Pedro",
+   "team": "CHE",
    "pos": "FWD",
-   "price": 15.9,
-   "purchase": 15.7,
-   "selling": 15.8,
+   "price": 7.5,
+   "purchase": 7.5,
+   "selling": 7.5,
    "purchase_source": "transfer"
   },
   {
