@@ -1,6 +1,6 @@
 # FPL price change projections
 
-Generated: 2026-12-28 02:33 UTC
+Generated: 2026-12-28 08:30 UTC
 
 Source: official FPL bootstrap-static feed. Tonight means the next 00:00 UK price change.
 Percent is projected progress (100 or more means a move is expected). L is the likelihood score, -5 to +5.
@@ -8,62 +8,65 @@ A projection can reverse before the update if transfers change.
 
 ## Expected to rise tonight (100% or more)
 
-None.
+| Player | Team | Pos | Price | Tonight | Next night | Night after | Net transfers GW |
+|---|---|---|---|---|---|---|---|
+| Kayode | BRE | DEF | 4.5 | 100% (L5) | 108% (L5) | 115% (L5) | +13104 |
+| Saliba | ARS | DEF | 5.9 | 100% (L5) | 111% (L5) | 122% (L5) | +13221 |
 
 ## Expected to fall tonight (-100% or less)
 
 | Player | Team | Pos | Price | Tonight | Next night | Night after | Net transfers GW |
 |---|---|---|---|---|---|---|---|
-| Rowe | AVL | DEF | 4.0 | -105% (L-5) | -111% (L-5) | -117% (L-5) | -68 |
-| Gonzalo | FUL | FWD | 5.6 | -103% (L-5) | -108% (L-5) | -112% (L-5) | -2787 |
-| George | EVE | MID | 5.5 | -101% (L-5) | -103% (L-5) | -106% (L-5) | -507 |
-| Bijol | LEE | DEF | 4.9 | -101% (L-5) | -104% (L-5) | -107% (L-5) | -409 |
+| George | EVE | MID | 5.5 | -107% (L-5) | -117% (L-5) | -127% (L-5) | -575 |
+| Gonzalo | FUL | FWD | 5.6 | -105% (L-5) | -112% (L-5) | -120% (L-5) | -3070 |
+| Clarke | IPS | MID | 5.2 | -102% (L-5) | -113% (L-5) | -123% (L-5) | -94 |
+| Rowe | AVL | DEF | 4.0 | -101% (L-5) | -103% (L-5) | -104% (L-5) | -72 |
+| Alderete [d] | SUN | DEF | 4.8 | -101% (L-5) | -103% (L-5) | -105% (L-5) | -120 |
+| Bijol | LEE | DEF | 4.9 | -100% (L-5) | -102% (L-5) | -104% (L-5) | -445 |
 
 ## Close to rising (80% to 99%)
 
 | Player | Team | Pos | Price | Tonight | Next night | Night after | Net transfers GW |
 |---|---|---|---|---|---|---|---|
-| Kayode | BRE | DEF | 4.5 | 99% (L4) | 104% (L5) | 108% (L5) | +11338 |
-| Saliba | ARS | DEF | 5.9 | 98% (L4) | 105% (L5) | 112% (L5) | +10726 |
-| Tzolakis | HUL | GKP | 4.7 | 93% (L3) | 98% (L4) | 102% (L5) | +17615 |
-| Vuskovic | BHA | DEF | 5.6 | 85% (L3) | 94% (L3) | 102% (L5) | +26478 |
-| J.Timber | ARS | DEF | 6.5 | 82% (L3) | 81% (L3) | 80% (L3) | -2537 |
-| Trafford | LEE | GKP | 5.2 | 82% (L3) | 83% (L3) | 84% (L3) | +4831 |
-| De Cuyper | BHA | DEF | 5.8 | 81% (L3) | 92% (L3) | 103% (L5) | +49651 |
+| Tzolakis | HUL | GKP | 4.7 | 95% (L4) | 103% (L5) | 110% (L5) | +19693 |
+| Vuskovic | BHA | DEF | 5.6 | 88% (L3) | 100% (L5) | 112% (L5) | +29210 |
+| De Cuyper | BHA | DEF | 5.8 | 86% (L3) | 104% (L5) | 122% (L5) | +53897 |
+| Trafford | LEE | GKP | 5.2 | 82% (L3) | 83% (L3) | 84% (L3) | +5345 |
+| J.Timber | ARS | DEF | 6.5 | 82% (L3) | 80% (L3) | 79% (L3) | -3001 |
 
 ## Close to falling (-80% to -99%)
 
 | Player | Team | Pos | Price | Tonight | Next night | Night after | Net transfers GW |
 |---|---|---|---|---|---|---|---|
-| Hughes | CRY | MID | 4.2 | -100% (L-4) | -101% (L-5) | -103% (L-5) | -2877 |
-| Alderete [d] | SUN | DEF | 4.8 | -99% (L-4) | -99% (L-4) | -99% (L-4) | -105 |
-| Botman | NEW | DEF | 5.0 | -98% (L-4) | -102% (L-5) | -106% (L-5) | -323 |
-| Austin | TOT | GKP | 4.0 | -98% (L-4) | -100% (L-4) | -102% (L-5) | -441 |
-| Walle Egeli | IPS | FWD | 4.3 | -96% (L-4) | -98% (L-4) | -100% (L-4) | -2310 |
-| Clarke | IPS | MID | 5.2 | -96% (L-4) | -99% (L-4) | -101% (L-5) | -67 |
-| Sessegnon [i] | FUL | DEF | 4.3 | -95% (L-4) | -97% (L-4) | -100% (L-4) | -234 |
-| Mamardashvili | LIV | GKP | 4.8 | -94% (L-3) | -98% (L-4) | -102% (L-5) | -53 |
-| Oriola | BHA | MID | 4.3 | -93% (L-3) | -93% (L-3) | -93% (L-3) | -165 |
-| Wright [i] | COV | FWD | 5.3 | -93% (L-3) | -93% (L-3) | -93% (L-3) | -21 |
-| Lammens | MUN | GKP | 4.7 | -92% (L-3) | -91% (L-3) | -90% (L-3) | -2767 |
-| Timber [i] | CRY | MID | 4.9 | -92% (L-3) | -92% (L-3) | -92% (L-3) | -74 |
-| Mainoo | MUN | MID | 5.5 | -91% (L-3) | -89% (L-3) | -88% (L-3) | -33 |
-| Lienou | LEE | DEF | 4.0 | -90% (L-3) | -84% (L-3) | -78% (L-3) | -20 |
-| Castagne | FUL | DEF | 4.5 | -90% (L-3) | -94% (L-3) | -97% (L-4) | -1559 |
-| Zirkzee | MUN | FWD | 5.3 | -90% (L-3) | -93% (L-3) | -96% (L-4) | -342 |
-| J.Cuenca | FUL | DEF | 4.4 | -89% (L-3) | -99% (L-4) | -110% (L-5) | -10 |
-| Fofana | SUN | MID | 5.3 | -89% (L-3) | -99% (L-4) | -109% (L-5) | -30 |
-| Zetterer | LEE | GKP | 4.0 | -88% (L-3) | -89% (L-3) | -90% (L-3) | -366 |
-| O'Shea | IPS | DEF | 3.9 | -86% (L-3) | -89% (L-3) | -91% (L-3) | -1190 |
-| Hato [i] | CHE | DEF | 4.4 | -86% (L-3) | -88% (L-3) | -89% (L-3) | -372 |
-| Palacios | FUL | MID | 5.2 | -86% (L-3) | -88% (L-3) | -91% (L-3) | -77 |
-| Pickford | EVE | GKP | 5.5 | -85% (L-3) | -90% (L-3) | -95% (L-3) | -14405 |
-| Szoboszlai | LIV | MID | 6.9 | -84% (L-3) | -83% (L-3) | -82% (L-3) | +4705 |
-| Ahanor [i] | CRY | DEF | 4.5 | -83% (L-3) | -83% (L-3) | -83% (L-3) | -32 |
-| King [i] | FUL | MID | 5.1 | -83% (L-3) | -86% (L-3) | -88% (L-3) | -3529 |
-| Diop | IPS | DEF | 3.8 | -83% (L-3) | -82% (L-3) | -82% (L-3) | +560 |
-| Samba | MCI | MID | 4.4 | -81% (L-3) | -75% (L-3) | -70% (L-3) | -14 |
-| Muñoz | NFO | DEF | 5.2 | -80% (L-3) | -83% (L-3) | -85% (L-3) | -3517 |
-| Gyabi [d] | HUL | MID | 4.4 | -80% (L-3) | -90% (L-3) | -100% (L-4) | -11 |
-| Morita [i] | HUL | MID | 4.9 | -80% (L-3) | -80% (L-3) | -80% (L-3) | -6 |
+| Hughes | CRY | MID | 4.2 | -100% (L-4) | -102% (L-5) | -105% (L-5) | -3121 |
+| Botman | NEW | DEF | 5.0 | -100% (L-4) | -106% (L-5) | -113% (L-5) | -378 |
+| Lienou | LEE | DEF | 4.0 | -99% (L-4) | -103% (L-5) | -107% (L-5) | -27 |
+| Oriola | BHA | MID | 4.3 | -99% (L-4) | -106% (L-5) | -113% (L-5) | -187 |
+| Austin | TOT | GKP | 4.0 | -98% (L-4) | -101% (L-5) | -103% (L-5) | -494 |
+| Walle Egeli | IPS | FWD | 4.3 | -97% (L-4) | -99% (L-4) | -101% (L-5) | -2472 |
+| Castagne | FUL | DEF | 4.5 | -97% (L-4) | -108% (L-5) | -120% (L-5) | -1746 |
+| Mamardashvili | LIV | GKP | 4.8 | -94% (L-3) | -101% (L-5) | -108% (L-5) | -52 |
+| Sessegnon [i] | FUL | DEF | 4.3 | -94% (L-3) | -96% (L-4) | -98% (L-4) | -248 |
+| Timber [i] | CRY | MID | 4.9 | -93% (L-3) | -93% (L-3) | -93% (L-3) | -78 |
+| Wright [i] | COV | FWD | 5.3 | -92% (L-3) | -90% (L-3) | -88% (L-3) | -20 |
+| Zirkzee | MUN | FWD | 5.3 | -91% (L-3) | -95% (L-4) | -99% (L-4) | -398 |
+| Lammens | MUN | GKP | 4.7 | -91% (L-3) | -88% (L-3) | -86% (L-3) | -2502 |
+| Mainoo | MUN | MID | 5.5 | -89% (L-3) | -85% (L-3) | -81% (L-3) | +69 |
+| Zetterer | LEE | GKP | 4.0 | -88% (L-3) | -90% (L-3) | -92% (L-3) | -390 |
+| Pickford | EVE | GKP | 5.5 | -88% (L-3) | -96% (L-4) | -104% (L-5) | -15858 |
+| Fofana | SUN | MID | 5.3 | -88% (L-3) | -98% (L-4) | -108% (L-5) | -35 |
+| O'Shea | IPS | DEF | 3.9 | -87% (L-3) | -90% (L-3) | -92% (L-3) | -1352 |
+| Hato [i] | CHE | DEF | 4.4 | -86% (L-3) | -88% (L-3) | -89% (L-3) | -406 |
+| King [i] | FUL | MID | 5.1 | -85% (L-3) | -91% (L-3) | -97% (L-4) | -3855 |
+| Palacios | FUL | MID | 5.2 | -85% (L-3) | -85% (L-3) | -85% (L-3) | -87 |
+| Samba | MCI | MID | 4.4 | -85% (L-3) | -85% (L-3) | -85% (L-3) | -10 |
+| Szoboszlai | LIV | MID | 6.9 | -85% (L-3) | -83% (L-3) | -82% (L-3) | +5332 |
+| McConnell | LIV | MID | 4.3 | -83% (L-3) | -87% (L-3) | -92% (L-3) | -35 |
+| Ahanor [i] | CRY | DEF | 4.5 | -83% (L-3) | -83% (L-3) | -83% (L-3) | -31 |
+| Doucouré [d] | CRY | MID | 4.7 | -83% (L-3) | -91% (L-3) | -99% (L-4) | -57 |
+| Diop | IPS | DEF | 3.8 | -82% (L-3) | -82% (L-3) | -82% (L-3) | +575 |
+| Muñoz | NFO | DEF | 5.2 | -82% (L-3) | -86% (L-3) | -90% (L-3) | -4005 |
+| Kulusevski | TOT | MID | 6.5 | -81% (L-3) | -81% (L-3) | -81% (L-3) | -8 |
+| Morita [i] | HUL | MID | 4.9 | -80% (L-3) | -80% (L-3) | -80% (L-3) | -7 |
+| Kudus | TOT | MID | 6.4 | -80% (L-3) | -101% (L-5) | -121% (L-5) | -4805 |
 
