@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27 22:55",
+ "generated_utc": "2026-12-28 02:33",
  "team_id": "2507254",
  "picks_from_gameweek": 17,
  "current_event": 17,
@@ -86,7 +86,7 @@
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
-   "price": 6.6,
+   "price": 6.7,
    "purchase": 6.0,
    "selling": 6.3,
    "purchase_source": "transfer"
@@ -131,9 +131,9 @@
    "name": "João Pedro",
    "team": "CHE",
    "pos": "FWD",
-   "price": 7.6,
+   "price": 7.7,
    "purchase": 7.5,
-   "selling": 7.5,
+   "selling": 7.6,
    "purchase_source": "transfer"
   },
   {
