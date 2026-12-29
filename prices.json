@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29 22:39",
+ "generated_utc": "2026-12-29 22:44",
  "players": [
   {
    "name": "Raya",
@@ -13,11 +13,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": 0.0,
+    "percent": -0.0,
     "likelihood": 0
    },
    "night_after": {
-    "percent": 1.8,
+    "percent": 1.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -36,15 +36,15 @@
    "cost_change_event": 0,
    "progress_now": -39.4,
    "tonight": {
-    "percent": -40.5,
+    "percent": -40.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -56.3,
+    "percent": -50.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -72.0,
+    "percent": -61.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -63,15 +63,15 @@
    "cost_change_event": 0,
    "progress_now": -0.6,
    "tonight": {
-    "percent": -1.3,
+    "percent": -1.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -10.2,
+    "percent": -10.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -19.2,
+    "percent": -19.1,
     "likelihood": -1
    },
    "calibrating": false,
@@ -94,11 +94,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.9,
+    "percent": 5.0,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 7.9,
+    "percent": 8.1,
     "likelihood": 1
    },
    "calibrating": false,
@@ -121,11 +121,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 77.3,
+    "percent": 77.6,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 76.1,
+    "percent": 76.5,
     "likelihood": 3
    },
    "calibrating": false,
@@ -142,17 +142,17 @@
    "pos": "DEF",
    "price": 6.0,
    "cost_change_event": 0,
-   "progress_now": 5.6,
+   "progress_now": 5.7,
    "tonight": {
     "percent": 6.2,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 14.8,
+    "percent": 15.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 23.5,
+    "percent": 24.8,
     "likelihood": 2
    },
    "calibrating": false,
@@ -169,17 +169,17 @@
    "pos": "MID",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -40.9,
+   "progress_now": -41.0,
    "tonight": {
-    "percent": -40.9,
+    "percent": -41.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -40.9,
+    "percent": -42.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -40.9,
+    "percent": -44.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -196,17 +196,17 @@
    "pos": "DEF",
    "price": 5.5,
    "cost_change_event": 0,
-   "progress_now": -82.2,
+   "progress_now": -82.3,
    "tonight": {
-    "percent": -82.8,
+    "percent": -82.7,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -91.3,
+    "percent": -90.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -99.9,
+    "percent": -98.9,
     "likelihood": -4
    },
    "calibrating": false,
@@ -229,11 +229,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 7.7,
+    "percent": 7.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 7.8,
+    "percent": 7.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -250,17 +250,17 @@
    "pos": "DEF",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": 58.1,
+   "progress_now": 58.2,
    "tonight": {
-    "percent": 58.4,
+    "percent": 58.3,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 61.6,
+    "percent": 61.3,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 64.9,
+    "percent": 64.2,
     "likelihood": 3
    },
    "calibrating": false,
@@ -283,11 +283,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -34.1,
+    "percent": -34.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -35.7,
+    "percent": -35.4,
     "likelihood": -2
    },
    "calibrating": false,
@@ -310,11 +310,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -57.1,
+    "percent": -56.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -57.7,
+    "percent": -57.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -333,15 +333,15 @@
    "cost_change_event": 0,
    "progress_now": -42.3,
    "tonight": {
-    "percent": -42.4,
+    "percent": -42.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -43.6,
+    "percent": -43.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -44.9,
+    "percent": -44.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -360,15 +360,15 @@
    "cost_change_event": 0,
    "progress_now": -53.4,
    "tonight": {
-    "percent": -54.0,
+    "percent": -53.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -63.7,
+    "percent": -62.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -73.3,
+    "percent": -70.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -385,17 +385,17 @@
    "pos": "MID",
    "price": 6.8,
    "cost_change_event": 0,
-   "progress_now": 145.7,
+   "progress_now": 146.2,
    "tonight": {
-    "percent": 149.0,
+    "percent": 148.9,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 196.8,
+    "percent": 196.1,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 244.5,
+    "percent": 243.2,
     "likelihood": 5
    },
    "calibrating": false,
@@ -418,11 +418,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 30.5,
+    "percent": 30.7,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 29.5,
+    "percent": 30.0,
     "likelihood": 2
    },
    "calibrating": false,
@@ -441,15 +441,15 @@
    "cost_change_event": 0,
    "progress_now": -51.1,
    "tonight": {
-    "percent": -51.0,
+    "percent": -51.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -49.8,
+    "percent": -51.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -48.6,
+    "percent": -51.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -495,15 +495,15 @@
    "cost_change_event": 0,
    "progress_now": -6.2,
    "tonight": {
-    "percent": -6.3,
+    "percent": -6.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -7.7,
+    "percent": -7.6,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -9.1,
+    "percent": -8.9,
     "likelihood": -1
    },
    "calibrating": false,
@@ -634,11 +634,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -26.9,
+    "percent": -26.1,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -27.7,
+    "percent": -26.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -655,17 +655,17 @@
    "pos": "FWD",
    "price": 7.5,
    "cost_change_event": 0,
-   "progress_now": 111.8,
+   "progress_now": 112.0,
    "tonight": {
     "percent": 113.2,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 132.8,
+    "percent": 132.3,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 152.4,
+    "percent": 151.5,
     "likelihood": 5
    },
    "calibrating": false,
@@ -709,17 +709,17 @@
    "pos": "DEF",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -77.4,
+   "progress_now": -77.5,
    "tonight": {
     "percent": -78.2,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -91.0,
+    "percent": -90.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -103.7,
+    "percent": -102.5,
     "likelihood": -5
    },
    "calibrating": false,
@@ -742,11 +742,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -25.6,
+    "percent": -25.5,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -29.5,
+    "percent": -29.3,
     "likelihood": -2
    },
    "calibrating": false,
@@ -769,11 +769,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 35.7,
+    "percent": 35.8,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 38.7,
+    "percent": 38.8,
     "likelihood": 2
    },
    "calibrating": false,
@@ -792,7 +792,7 @@
    "cost_change_event": 0,
    "progress_now": -1.9,
    "tonight": {
-    "percent": -2.0,
+    "percent": -1.6,
     "likelihood": -1
    },
    "next_night": {
@@ -800,8 +800,8 @@
     "likelihood": -1
    },
    "night_after": {
-    "percent": -6.5,
-    "likelihood": -1
+    "percent": 0.1,
+    "likelihood": 1
    },
    "calibrating": false,
    "locked_until": null,
@@ -844,7 +844,7 @@
    "pos": "DEF",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -41.8,
+   "progress_now": -41.7,
    "tonight": {
     "percent": -41.6,
     "likelihood": -3
@@ -877,7 +877,7 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -2.0,
+    "percent": -2.6,
     "likelihood": -1
    },
    "night_after": {
@@ -908,7 +908,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 8.6,
+    "percent": 8.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -958,11 +958,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 23.9,
+    "percent": 24.0,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 25.4,
+    "percent": 25.5,
     "likelihood": 2
    },
    "calibrating": false,
@@ -1062,15 +1062,15 @@
    "cost_change_event": 0,
    "progress_now": -23.8,
    "tonight": {
-    "percent": -24.2,
+    "percent": -24.1,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -29.5,
+    "percent": -28.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -34.9,
+    "percent": -33.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -1116,15 +1116,15 @@
    "cost_change_event": 0,
    "progress_now": -89.3,
    "tonight": {
-    "percent": -89.6,
+    "percent": -89.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -94.3,
+    "percent": -93.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -99.0,
+    "percent": -97.4,
     "likelihood": -4
    },
    "calibrating": false,
@@ -1143,15 +1143,15 @@
    "cost_change_event": 0,
    "progress_now": -48.2,
    "tonight": {
-    "percent": -48.5,
+    "percent": -48.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -53.2,
+    "percent": -51.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -57.9,
+    "percent": -55.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -1251,15 +1251,15 @@
    "cost_change_event": 0,
    "progress_now": -86.4,
    "tonight": {
-    "percent": -86.5,
+    "percent": -86.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -88.5,
+    "percent": -87.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -90.6,
+    "percent": -88.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -1282,11 +1282,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.4,
+    "percent": 3.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.3,
+    "percent": 3.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -1309,11 +1309,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -11.1,
+    "percent": -10.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -12.0,
+    "percent": -11.4,
     "likelihood": -1
    },
    "calibrating": false,
@@ -1330,17 +1330,17 @@
    "pos": "MID",
    "price": 6.3,
    "cost_change_event": 0,
-   "progress_now": 56.8,
+   "progress_now": 57.3,
    "tonight": {
     "percent": 60.2,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 109.5,
+    "percent": 110.4,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 158.8,
+    "percent": 160.6,
     "likelihood": 5
    },
    "calibrating": false,
@@ -1363,7 +1363,7 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.5,
+    "percent": 2.6,
     "likelihood": 1
    },
    "night_after": {
@@ -1440,15 +1440,15 @@
    "cost_change_event": 0,
    "progress_now": -0.3,
    "tonight": {
-    "percent": -0.3,
+    "percent": -0.7,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -0.3,
+    "percent": -8.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -0.3,
+    "percent": -15.8,
     "likelihood": -1
    },
    "calibrating": false,
@@ -1465,17 +1465,17 @@
    "pos": "FWD",
    "price": 7.0,
    "cost_change_event": 0,
-   "progress_now": 64.8,
+   "progress_now": 65.0,
    "tonight": {
     "percent": 66.5,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 91.1,
+    "percent": 90.7,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 115.6,
+    "percent": 115.0,
     "likelihood": 5
    },
    "calibrating": false,
@@ -1502,7 +1502,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.7,
+    "percent": 2.8,
     "likelihood": 1
    },
    "calibrating": false,
@@ -1548,15 +1548,15 @@
    "cost_change_event": 0,
    "progress_now": 30.3,
    "tonight": {
-    "percent": 30.5,
+    "percent": 30.4,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 33.0,
+    "percent": 32.2,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 35.5,
+    "percent": 34.0,
     "likelihood": 2
    },
    "calibrating": false,
@@ -1579,11 +1579,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -3.5,
+    "percent": -1.6,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -6.9,
+    "percent": -3.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -1660,11 +1660,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.2,
+    "percent": 0.3,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.1,
+    "percent": 0.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -1691,7 +1691,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.3,
+    "percent": 3.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -1789,17 +1789,17 @@
    "pos": "GKP",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": 77.9,
+   "progress_now": 77.8,
    "tonight": {
     "percent": 77.8,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 77.2,
+    "percent": 77.3,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 76.6,
+    "percent": 76.8,
     "likelihood": 3
    },
    "calibrating": false,
@@ -1822,11 +1822,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -62.5,
+    "percent": -63.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -64.0,
+    "percent": -65.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -1876,11 +1876,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 40.1,
+    "percent": 40.5,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 37.6,
+    "percent": 38.3,
     "likelihood": 2
    },
    "calibrating": false,
@@ -1897,17 +1897,17 @@
    "pos": "DEF",
    "price": 5.4,
    "cost_change_event": 0,
-   "progress_now": -22.1,
+   "progress_now": -22.2,
    "tonight": {
     "percent": -22.8,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -33.8,
+    "percent": -33.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -44.7,
+    "percent": -44.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -1930,11 +1930,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -30.2,
+    "percent": -31.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -24.5,
+    "percent": -25.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -1984,11 +1984,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 17.2,
+    "percent": 17.3,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 17.1,
+    "percent": 17.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -2034,16 +2034,16 @@
    "cost_change_event": 0,
    "progress_now": 0.0,
    "tonight": {
-    "percent": 0.0,
+    "percent": -0.0,
     "likelihood": 0
    },
    "next_night": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -2.2,
+    "likelihood": -1
    },
    "night_after": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -4.3,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -2065,11 +2065,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": -3.0,
+    "percent": -2.6,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -13.7,
+    "percent": -13.1,
     "likelihood": -1
    },
    "calibrating": false,
@@ -2086,17 +2086,17 @@
    "pos": "MID",
    "price": 6.7,
    "cost_change_event": 0,
-   "progress_now": -71.6,
+   "progress_now": -72.1,
    "tonight": {
-    "percent": -75.2,
+    "percent": -75.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -127.0,
+    "percent": -125.7,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -178.9,
+    "percent": -176.2,
     "likelihood": -5
    },
    "calibrating": false,
@@ -2119,11 +2119,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -32.6,
+    "percent": -32.4,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -33.4,
+    "percent": -33.1,
     "likelihood": -2
    },
    "calibrating": false,
@@ -2146,11 +2146,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 36.5,
+    "percent": 36.4,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 35.7,
+    "percent": 35.6,
     "likelihood": 2
    },
    "calibrating": false,
@@ -2167,17 +2167,17 @@
    "pos": "MID",
    "price": 4.8,
    "cost_change_event": 0,
-   "progress_now": -63.9,
+   "progress_now": -63.8,
    "tonight": {
-    "percent": -63.9,
+    "percent": -63.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -63.9,
+    "percent": -63.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -63.9,
+    "percent": -63.8,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2194,17 +2194,17 @@
    "pos": "MID",
    "price": 4.7,
    "cost_change_event": 0,
-   "progress_now": -11.2,
+   "progress_now": -11.0,
    "tonight": {
-    "percent": -12.6,
+    "percent": -11.9,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -31.8,
+    "percent": -26.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -51.0,
+    "percent": -40.8,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2227,7 +2227,7 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.6,
+    "percent": 4.5,
     "likelihood": 1
    },
    "night_after": {
@@ -2366,7 +2366,7 @@
     "likelihood": 2
    },
    "night_after": {
-    "percent": 23.9,
+    "percent": 24.0,
     "likelihood": 2
    },
    "calibrating": false,
@@ -2383,17 +2383,17 @@
    "pos": "FWD",
    "price": 6.6,
    "cost_change_event": 0,
-   "progress_now": -125.0,
+   "progress_now": -125.9,
    "tonight": {
-    "percent": -130.9,
+    "percent": -130.8,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -215.5,
+    "percent": -214.5,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -300.1,
+    "percent": -298.2,
     "likelihood": -5
    },
    "calibrating": false,
@@ -2443,11 +2443,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.0,
+    "percent": 3.1,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.1,
+    "percent": 3.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -2464,7 +2464,7 @@
    "pos": "DEF",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": 21.8,
+   "progress_now": 21.7,
    "tonight": {
     "percent": 21.6,
     "likelihood": 2
@@ -2474,7 +2474,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 16.8,
+    "percent": 16.9,
     "likelihood": 1
    },
    "calibrating": false,
@@ -2520,15 +2520,15 @@
    "cost_change_event": 0,
    "progress_now": -32.6,
    "tonight": {
-    "percent": -33.7,
+    "percent": -33.0,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -49.0,
+    "percent": -40.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -64.3,
+    "percent": -47.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2545,17 +2545,17 @@
    "pos": "GKP",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -23.0,
+   "progress_now": -22.8,
    "tonight": {
-    "percent": -23.0,
+    "percent": -22.8,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -23.0,
+    "percent": -22.8,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -23.0,
+    "percent": -22.8,
     "likelihood": -2
    },
    "calibrating": false,
@@ -2609,7 +2609,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.1,
+    "percent": 6.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -2632,11 +2632,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -77.9,
+    "percent": -77.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -78.7,
+    "percent": -78.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2659,11 +2659,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 67.7,
+    "percent": 67.5,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 68.8,
+    "percent": 68.5,
     "likelihood": 3
    },
    "calibrating": false,
@@ -2686,11 +2686,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 44.9,
+    "percent": 44.4,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 45.7,
+    "percent": 44.7,
     "likelihood": 3
    },
    "calibrating": false,
@@ -2713,11 +2713,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 24.4,
+    "percent": 23.7,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 27.7,
+    "percent": 26.4,
     "likelihood": 2
    },
    "calibrating": false,
@@ -2740,11 +2740,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.7,
+    "percent": 4.6,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 5.6,
+    "percent": 5.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -2763,15 +2763,15 @@
    "cost_change_event": 0,
    "progress_now": -39.0,
    "tonight": {
-    "percent": -39.3,
+    "percent": -39.1,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -43.9,
+    "percent": -41.0,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -48.5,
+    "percent": -42.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2788,17 +2788,17 @@
    "pos": "DEF",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -44.6,
+   "progress_now": -44.5,
    "tonight": {
-    "percent": -44.6,
+    "percent": -44.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -44.6,
+    "percent": -44.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -44.6,
+    "percent": -44.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2869,17 +2869,17 @@
    "pos": "MID",
    "price": 5.7,
    "cost_change_event": 0,
-   "progress_now": -55.8,
+   "progress_now": -55.9,
    "tonight": {
-    "percent": -56.4,
+    "percent": -56.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -65.3,
+    "percent": -64.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -74.2,
+    "percent": -72.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -2898,15 +2898,15 @@
    "cost_change_event": 0,
    "progress_now": 75.9,
    "tonight": {
-    "percent": 75.9,
+    "percent": 75.8,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 75.3,
+    "percent": 74.5,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 74.8,
+    "percent": 73.2,
     "likelihood": 3
    },
    "calibrating": false,
@@ -2956,11 +2956,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -13.3,
+    "percent": -12.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -17.3,
+    "percent": -16.4,
     "likelihood": -1
    },
    "calibrating": false,
@@ -2983,11 +2983,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 11.4,
+    "percent": 11.3,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 11.3,
+    "percent": 11.1,
     "likelihood": 1
    },
    "calibrating": false,
@@ -3060,7 +3060,7 @@
    "cost_change_event": 0,
    "progress_now": -57.6,
    "tonight": {
-    "percent": -57.7,
+    "percent": -57.8,
     "likelihood": -3
    },
    "next_night": {
@@ -3068,7 +3068,7 @@
     "likelihood": -3
    },
    "night_after": {
-    "percent": -61.9,
+    "percent": -61.8,
     "likelihood": -3
    },
    "calibrating": false,
@@ -3118,11 +3118,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 42.3,
+    "percent": 42.4,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 42.3,
+    "percent": 42.5,
     "likelihood": 3
    },
    "calibrating": false,
@@ -3145,11 +3145,11 @@
     "likelihood": 5
    },
    "next_night": {
-    "percent": 128.7,
+    "percent": 129.2,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 124.6,
+    "percent": 125.6,
     "likelihood": 5
    },
    "calibrating": false,
@@ -3195,15 +3195,15 @@
    "cost_change_event": 0,
    "progress_now": -76.7,
    "tonight": {
-    "percent": -76.7,
+    "percent": -76.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -76.9,
+    "percent": -78.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -77.0,
+    "percent": -79.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -3226,7 +3226,7 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -64.9,
+    "percent": -65.0,
     "likelihood": -3
    },
    "night_after": {
@@ -3247,17 +3247,17 @@
    "pos": "DEF",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -24.0,
+   "progress_now": -24.1,
    "tonight": {
-    "percent": -24.0,
+    "percent": -24.1,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -24.0,
+    "percent": -24.1,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -24.0,
+    "percent": -24.1,
     "likelihood": -2
    },
    "calibrating": false,
@@ -3284,7 +3284,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.5,
+    "percent": 0.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -3330,15 +3330,15 @@
    "cost_change_event": 0,
    "progress_now": 6.4,
    "tonight": {
-    "percent": 6.4,
+    "percent": 6.5,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 7.2,
+    "percent": 7.3,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 7.9,
+    "percent": 8.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -3357,15 +3357,15 @@
    "cost_change_event": 0,
    "progress_now": 44.1,
    "tonight": {
-    "percent": 44.4,
+    "percent": 44.3,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 48.5,
+    "percent": 47.9,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 52.5,
+    "percent": 51.5,
     "likelihood": 3
    },
    "calibrating": false,
@@ -3382,13 +3382,13 @@
    "pos": "GKP",
    "price": 3.8,
    "cost_change_event": 0,
-   "progress_now": -53.2,
+   "progress_now": -53.3,
    "tonight": {
     "percent": -53.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -55.9,
+    "percent": -55.8,
     "likelihood": -3
    },
    "night_after": {
@@ -3415,11 +3415,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 17.0,
+    "percent": 16.8,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 18.1,
+    "percent": 17.8,
     "likelihood": 1
    },
    "calibrating": false,
@@ -3446,7 +3446,7 @@
     "likelihood": 2
    },
    "night_after": {
-    "percent": 29.7,
+    "percent": 29.8,
     "likelihood": 2
    },
    "calibrating": false,
@@ -3463,17 +3463,17 @@
    "pos": "DEF",
    "price": 5.8,
    "cost_change_event": 0,
-   "progress_now": 117.1,
+   "progress_now": 117.2,
    "tonight": {
     "percent": 117.8,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 129.3,
+    "percent": 129.0,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 140.8,
+    "percent": 140.2,
     "likelihood": 5
    },
    "calibrating": false,
@@ -3496,11 +3496,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -24.7,
+    "percent": -24.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -28.6,
+    "percent": -28.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -3577,11 +3577,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 1.0,
+    "percent": 0.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.9,
+    "percent": 0.8,
     "likelihood": 1
    },
    "calibrating": false,
@@ -3608,7 +3608,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.9,
+    "percent": 1.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -3679,17 +3679,17 @@
    "pos": "MID",
    "price": 5.8,
    "cost_change_event": 0,
-   "progress_now": 28.4,
+   "progress_now": 28.5,
    "tonight": {
     "percent": 28.5,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 29.8,
+    "percent": 30.0,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 31.1,
+    "percent": 31.5,
     "likelihood": 2
    },
    "calibrating": false,
@@ -3706,17 +3706,17 @@
    "pos": "MID",
    "price": 6.4,
    "cost_change_event": 0,
-   "progress_now": 44.3,
+   "progress_now": 44.4,
    "tonight": {
-    "percent": 45.1,
+    "percent": 45.0,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 56.8,
+    "percent": 55.3,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 68.5,
+    "percent": 65.7,
     "likelihood": 3
    },
    "calibrating": false,
@@ -3733,17 +3733,17 @@
    "pos": "FWD",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": -24.0,
+   "progress_now": -24.1,
    "tonight": {
     "percent": -24.5,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -31.7,
+    "percent": -31.8,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -38.8,
+    "percent": -39.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -3787,17 +3787,17 @@
    "pos": "MID",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": 71.0,
+   "progress_now": 71.1,
    "tonight": {
-    "percent": 71.7,
+    "percent": 71.8,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 82.1,
+    "percent": 82.4,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 92.4,
+    "percent": 93.0,
     "likelihood": 3
    },
    "calibrating": false,
@@ -3841,17 +3841,17 @@
    "pos": "MID",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -53.0,
+   "progress_now": -53.1,
    "tonight": {
-    "percent": -54.2,
+    "percent": -54.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -72.0,
+    "percent": -70.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -89.7,
+    "percent": -86.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -3870,15 +3870,15 @@
    "cost_change_event": 0,
    "progress_now": -5.7,
    "tonight": {
-    "percent": -5.9,
+    "percent": -5.7,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.1,
+    "percent": -5.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -12.3,
+    "percent": -5.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -3949,17 +3949,17 @@
    "pos": "MID",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -102.3,
+   "progress_now": -102.4,
    "tonight": {
-    "percent": -102.3,
+    "percent": -102.4,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -102.3,
+    "percent": -102.4,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -102.3,
+    "percent": -102.4,
     "likelihood": -5
    },
    "calibrating": false,
@@ -4005,16 +4005,16 @@
    "cost_change_event": 0,
    "progress_now": -12.5,
    "tonight": {
-    "percent": -12.5,
+    "percent": -13.7,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -12.5,
-    "likelihood": -1
+    "percent": -34.3,
+    "likelihood": -2
    },
    "night_after": {
-    "percent": -12.5,
-    "likelihood": -1
+    "percent": -54.9,
+    "likelihood": -3
    },
    "calibrating": false,
    "locked_until": null,
@@ -4030,17 +4030,17 @@
    "pos": "FWD",
    "price": 5.4,
    "cost_change_event": 0,
-   "progress_now": 19.2,
+   "progress_now": 19.3,
    "tonight": {
     "percent": 20.3,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 36.9,
+    "percent": 37.7,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 53.6,
+    "percent": 55.1,
     "likelihood": 3
    },
    "calibrating": false,
@@ -4059,15 +4059,15 @@
    "cost_change_event": 0,
    "progress_now": -39.4,
    "tonight": {
-    "percent": -39.1,
+    "percent": -38.9,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -35.5,
+    "percent": -32.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -31.8,
+    "percent": -26.4,
     "likelihood": -2
    },
    "calibrating": false,
@@ -4090,11 +4090,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 5.1,
+    "percent": 5.0,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 5.5,
+    "percent": 5.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4117,11 +4117,11 @@
     "likelihood": 5
    },
    "next_night": {
-    "percent": 110.0,
+    "percent": 109.3,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 119.3,
+    "percent": 118.0,
     "likelihood": 5
    },
    "calibrating": false,
@@ -4140,7 +4140,7 @@
    "cost_change_event": 0,
    "progress_now": -23.7,
    "tonight": {
-    "percent": -24.0,
+    "percent": -23.9,
     "likelihood": -2
    },
    "next_night": {
@@ -4192,17 +4192,17 @@
    "pos": "MID",
    "price": 4.2,
    "cost_change_event": 0,
-   "progress_now": -19.4,
+   "progress_now": -19.5,
    "tonight": {
-    "percent": -19.6,
+    "percent": -19.7,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -22.4,
+    "percent": -22.8,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -25.2,
+    "percent": -25.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -4219,9 +4219,9 @@
    "pos": "DEF",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -7.0,
+   "progress_now": -6.6,
    "tonight": {
-    "percent": -3.7,
+    "percent": -3.9,
     "likelihood": -1
    },
    "next_night": {
@@ -4283,7 +4283,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.2,
+    "percent": 2.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4364,7 +4364,7 @@
     "likelihood": 2
    },
    "night_after": {
-    "percent": 21.5,
+    "percent": 21.3,
     "likelihood": 2
    },
    "calibrating": false,
@@ -4381,17 +4381,17 @@
    "pos": "MID",
    "price": 8.1,
    "cost_change_event": 0,
-   "progress_now": 25.8,
+   "progress_now": 25.7,
    "tonight": {
     "percent": 25.5,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 20.6,
+    "percent": 20.8,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 15.7,
+    "percent": 16.1,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4414,11 +4414,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 9.0,
+    "percent": 8.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 8.5,
+    "percent": 8.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4441,11 +4441,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": -3.5,
+    "percent": -0.2,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -11.2,
+    "percent": -4.8,
     "likelihood": -1
    },
    "calibrating": false,
@@ -4522,11 +4522,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -75.5,
+    "percent": -75.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -76.0,
+    "percent": -76.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -4570,17 +4570,17 @@
    "pos": "DEF",
    "price": 4.7,
    "cost_change_event": 0,
-   "progress_now": 8.8,
+   "progress_now": 8.9,
    "tonight": {
     "percent": 8.9,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 9.2,
+    "percent": 9.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 9.5,
+    "percent": 9.9,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4603,11 +4603,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 5.0,
+    "percent": 4.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 5.0,
+    "percent": 4.8,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4651,18 +4651,18 @@
    "pos": "DEF",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -90.3,
+   "progress_now": -90.4,
    "tonight": {
     "percent": -90.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -92.5,
+    "percent": -93.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -94.6,
-    "likelihood": -3
+    "percent": -95.7,
+    "likelihood": -4
    },
    "calibrating": false,
    "locked_until": null,
@@ -4759,17 +4759,17 @@
    "pos": "DEF",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -0.9,
+   "progress_now": -1.0,
    "tonight": {
-    "percent": -1.9,
+    "percent": -2.0,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -16.8,
+    "percent": -18.4,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -31.6,
+    "percent": -34.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -4792,11 +4792,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -3.5,
+    "percent": -3.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -5.2,
+    "percent": -5.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -4813,17 +4813,17 @@
    "pos": "MID",
    "price": 6.6,
    "cost_change_event": 0,
-   "progress_now": 33.6,
+   "progress_now": 33.5,
    "tonight": {
     "percent": 33.3,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 29.1,
+    "percent": 29.8,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 25.0,
+    "percent": 26.3,
     "likelihood": 2
    },
    "calibrating": false,
@@ -4850,7 +4850,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 12.8,
+    "percent": 12.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -4896,7 +4896,7 @@
    "cost_change_event": 0,
    "progress_now": 31.4,
    "tonight": {
-    "percent": 31.4,
+    "percent": 31.5,
     "likelihood": 2
    },
    "next_night": {
@@ -4904,7 +4904,7 @@
     "likelihood": 2
    },
    "night_after": {
-    "percent": 33.5,
+    "percent": 33.6,
     "likelihood": 2
    },
    "calibrating": false,
@@ -4931,7 +4931,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.6,
+    "percent": 2.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -5002,17 +5002,17 @@
    "pos": "FWD",
    "price": 7.7,
    "cost_change_event": 0,
-   "progress_now": 77.8,
+   "progress_now": 78.1,
    "tonight": {
     "percent": 80.3,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 116.5,
+    "percent": 117.3,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 152.7,
+    "percent": 154.3,
     "likelihood": 5
    },
    "calibrating": false,
@@ -5056,7 +5056,7 @@
    "pos": "FWD",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -60.7,
+   "progress_now": -60.8,
    "tonight": {
     "percent": -60.9,
     "likelihood": -3
@@ -5066,7 +5066,7 @@
     "likelihood": -3
    },
    "night_after": {
-    "percent": -65.1,
+    "percent": -65.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -5116,11 +5116,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.3,
+    "percent": 4.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 4.1,
+    "percent": 4.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -5193,15 +5193,15 @@
    "cost_change_event": 0,
    "progress_now": -55.1,
    "tonight": {
-    "percent": -55.1,
+    "percent": -55.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -55.1,
+    "percent": -57.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -55.1,
+    "percent": -60.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -5224,11 +5224,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 7.2,
+    "percent": 7.1,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 7.4,
+    "percent": 7.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -5272,18 +5272,18 @@
    "pos": "GKP",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -18.1,
+   "progress_now": -18.2,
    "tonight": {
-    "percent": -17.8,
+    "percent": -18.7,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -13.6,
-    "likelihood": -1
+    "percent": -27.7,
+    "likelihood": -2
    },
    "night_after": {
-    "percent": -9.5,
-    "likelihood": -1
+    "percent": -36.7,
+    "likelihood": -2
    },
    "calibrating": false,
    "locked_until": null,
@@ -5382,15 +5382,15 @@
    "cost_change_event": 0,
    "progress_now": -10.0,
    "tonight": {
-    "percent": -10.7,
+    "percent": -10.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -21.5,
-    "likelihood": -2
+    "percent": -15.7,
+    "likelihood": -1
    },
    "night_after": {
-    "percent": -32.3,
+    "percent": -21.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -5461,18 +5461,18 @@
    "pos": "GKP",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -4.3,
+   "progress_now": -4.4,
    "tonight": {
-    "percent": -4.1,
+    "percent": -4.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -1.3,
+    "percent": -3.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -3.0,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -5569,17 +5569,17 @@
    "pos": "DEF",
    "price": 4.0,
    "cost_change_event": 0,
-   "progress_now": -93.0,
+   "progress_now": -93.1,
    "tonight": {
     "percent": -93.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -98.9,
+    "percent": -98.7,
     "likelihood": -4
    },
    "night_after": {
-    "percent": -104.5,
+    "percent": -104.1,
     "likelihood": -5
    },
    "calibrating": false,
@@ -5598,15 +5598,15 @@
    "cost_change_event": 0,
    "progress_now": -71.3,
    "tonight": {
-    "percent": -71.9,
+    "percent": -71.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -80.3,
+    "percent": -71.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -88.8,
+    "percent": -71.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -5625,15 +5625,15 @@
    "cost_change_event": 0,
    "progress_now": -6.0,
    "tonight": {
-    "percent": -6.0,
+    "percent": -6.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -6.0,
+    "percent": -9.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -6.0,
+    "percent": -13.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -5677,17 +5677,17 @@
    "pos": "DEF",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -73.9,
+   "progress_now": -74.0,
    "tonight": {
-    "percent": -73.9,
+    "percent": -74.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -73.9,
+    "percent": -74.0,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -73.9,
+    "percent": -74.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -5737,11 +5737,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.3,
+    "percent": 2.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.6,
+    "percent": 2.8,
     "likelihood": 1
    },
    "calibrating": false,
@@ -5758,17 +5758,17 @@
    "pos": "MID",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": -18.6,
+   "progress_now": -18.8,
    "tonight": {
-    "percent": -19.8,
+    "percent": -19.6,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -36.3,
+    "percent": -34.5,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -52.9,
+    "percent": -49.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -5787,15 +5787,15 @@
    "cost_change_event": 0,
    "progress_now": -88.3,
    "tonight": {
-    "percent": -88.3,
+    "percent": -88.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -88.3,
+    "percent": -88.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -88.3,
+    "percent": -88.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -5818,7 +5818,7 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.1,
+    "percent": 3.2,
     "likelihood": 1
    },
    "night_after": {
@@ -5839,17 +5839,17 @@
    "pos": "MID",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -30.7,
+   "progress_now": -30.9,
    "tonight": {
-    "percent": -30.7,
+    "percent": -30.9,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -30.7,
+    "percent": -30.9,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -30.7,
+    "percent": -30.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -5957,7 +5957,7 @@
     "likelihood": -3
    },
    "night_after": {
-    "percent": -72.1,
+    "percent": -72.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -6028,17 +6028,17 @@
    "pos": "FWD",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": -87.4,
+   "progress_now": -87.5,
    "tonight": {
-    "percent": -87.4,
+    "percent": -87.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -87.4,
+    "percent": -87.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -87.4,
+    "percent": -87.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -6061,11 +6061,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 14.1,
+    "percent": 14.0,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 13.9,
+    "percent": 13.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6163,17 +6163,17 @@
    "pos": "FWD",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": -6.0,
+   "progress_now": -6.1,
    "tonight": {
     "percent": -6.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -7.6,
+    "percent": -7.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -9.1,
+    "percent": -9.2,
     "likelihood": -1
    },
    "calibrating": false,
@@ -6192,15 +6192,15 @@
    "cost_change_event": 0,
    "progress_now": -17.1,
    "tonight": {
-    "percent": -17.3,
+    "percent": -17.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -19.9,
+    "percent": -19.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -22.5,
+    "percent": -20.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -6219,15 +6219,15 @@
    "cost_change_event": 0,
    "progress_now": -27.4,
    "tonight": {
-    "percent": -27.4,
+    "percent": -27.6,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -27.4,
+    "percent": -31.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -27.4,
+    "percent": -34.5,
     "likelihood": -2
    },
    "calibrating": false,
@@ -6246,15 +6246,15 @@
    "cost_change_event": 0,
    "progress_now": 1.8,
    "tonight": {
-    "percent": 1.8,
+    "percent": 1.7,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 1.6,
+    "percent": 1.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 1.4,
+    "percent": 1.1,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6277,11 +6277,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -52.0,
+    "percent": -51.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -56.3,
+    "percent": -55.8,
     "likelihood": -3
    },
    "calibrating": false,
@@ -6304,11 +6304,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.5,
+    "percent": 0.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.5,
+    "percent": 0.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6331,11 +6331,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 5.4,
+    "percent": 5.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 5.5,
+    "percent": 5.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6381,15 +6381,15 @@
    "cost_change_event": 0,
    "progress_now": 3.3,
    "tonight": {
-    "percent": 3.4,
+    "percent": 3.3,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.6,
+    "percent": 3.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.9,
+    "percent": 3.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6408,15 +6408,15 @@
    "cost_change_event": 0,
    "progress_now": -7.4,
    "tonight": {
-    "percent": -7.3,
+    "percent": -7.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -7.1,
+    "percent": -7.2,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -6.9,
+    "percent": -7.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -6433,17 +6433,17 @@
    "pos": "GKP",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -52.4,
+   "progress_now": -52.3,
    "tonight": {
-    "percent": -52.8,
+    "percent": -52.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -59.4,
+    "percent": -55.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -65.9,
+    "percent": -58.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -6462,15 +6462,15 @@
    "cost_change_event": 0,
    "progress_now": -21.6,
    "tonight": {
-    "percent": -21.7,
+    "percent": -21.8,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -23.9,
+    "percent": -24.5,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -26.0,
+    "percent": -27.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -6516,15 +6516,15 @@
    "cost_change_event": 0,
    "progress_now": -6.0,
    "tonight": {
-    "percent": -6.1,
+    "percent": -6.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -8.2,
+    "percent": -8.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -10.2,
+    "percent": -10.4,
     "likelihood": -1
    },
    "calibrating": false,
@@ -6574,11 +6574,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -63.9,
+    "percent": -63.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -69.8,
+    "percent": -69.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -6595,17 +6595,17 @@
    "pos": "DEF",
    "price": 4.2,
    "cost_change_event": 0,
-   "progress_now": -16.9,
+   "progress_now": -16.8,
    "tonight": {
-    "percent": -16.4,
+    "percent": -16.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -8.9,
+    "percent": -8.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -1.4,
+    "percent": -1.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -6628,11 +6628,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -7.9,
+    "percent": -7.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -8.9,
+    "percent": -8.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -6651,15 +6651,15 @@
    "cost_change_event": 0,
    "progress_now": -5.0,
    "tonight": {
-    "percent": -4.9,
+    "percent": -5.0,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -3.9,
+    "percent": -4.0,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -2.8,
+    "percent": -3.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -6686,7 +6686,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 18.1,
+    "percent": 18.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6709,11 +6709,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.5,
+    "percent": 2.6,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 4.0,
+    "percent": 4.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -6759,15 +6759,15 @@
    "cost_change_event": 0,
    "progress_now": -19.1,
    "tonight": {
-    "percent": -19.4,
+    "percent": -19.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -22.7,
+    "percent": -22.2,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -26.0,
+    "percent": -25.1,
     "likelihood": -2
    },
    "calibrating": false,
@@ -6867,7 +6867,7 @@
    "cost_change_event": 0,
    "progress_now": -87.1,
    "tonight": {
-    "percent": -87.4,
+    "percent": -87.3,
     "likelihood": -3
    },
    "next_night": {
@@ -7000,17 +7000,17 @@
    "pos": "FWD",
    "price": 6.3,
    "cost_change_event": 0,
-   "progress_now": -33.1,
+   "progress_now": -33.3,
    "tonight": {
-    "percent": -34.3,
+    "percent": -34.2,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -50.9,
+    "percent": -50.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -67.6,
+    "percent": -66.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7114,12 +7114,12 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -19.8,
+    "percent": -19.0,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -20.6,
-    "likelihood": -2
+    "percent": -19.1,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -7141,11 +7141,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -17.5,
+    "percent": -18.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -21.5,
+    "percent": -22.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -7162,17 +7162,17 @@
    "pos": "DEF",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": -45.0,
+   "progress_now": -45.1,
    "tonight": {
-    "percent": -45.2,
+    "percent": -45.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -47.7,
+    "percent": -52.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -50.2,
+    "percent": -59.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7216,18 +7216,18 @@
    "pos": "DEF",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -92.4,
+   "progress_now": -92.7,
    "tonight": {
-    "percent": -92.4,
+    "percent": -93.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -92.4,
-    "likelihood": -3
+    "percent": -112.5,
+    "likelihood": -5
    },
    "night_after": {
-    "percent": -92.4,
-    "likelihood": -3
+    "percent": -131.2,
+    "likelihood": -5
    },
    "calibrating": false,
    "locked_until": null,
@@ -7272,15 +7272,15 @@
    "cost_change_event": 0,
    "progress_now": -111.4,
    "tonight": {
-    "percent": -111.9,
+    "percent": -111.8,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -119.0,
+    "percent": -118.9,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -126.1,
+    "percent": -126.0,
     "likelihood": -5
    },
    "calibrating": false,
@@ -7303,11 +7303,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 18.6,
+    "percent": 18.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 19.9,
+    "percent": 19.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -7405,17 +7405,17 @@
    "pos": "MID",
    "price": 5.7,
    "cost_change_event": 0,
-   "progress_now": -61.6,
+   "progress_now": -61.5,
    "tonight": {
-    "percent": -61.6,
+    "percent": -61.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -61.6,
+    "percent": -61.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -61.6,
+    "percent": -61.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7438,11 +7438,11 @@
     "likelihood": -5
    },
    "next_night": {
-    "percent": -115.9,
+    "percent": -115.5,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -119.9,
+    "percent": -119.0,
     "likelihood": -5
    },
    "calibrating": false,
@@ -7461,15 +7461,15 @@
    "cost_change_event": 0,
    "progress_now": -37.3,
    "tonight": {
-    "percent": -38.5,
+    "percent": -37.9,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -56.5,
+    "percent": -48.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -74.5,
+    "percent": -58.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7488,15 +7488,15 @@
    "cost_change_event": 0,
    "progress_now": -25.3,
    "tonight": {
-    "percent": -26.0,
+    "percent": -25.9,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -36.1,
+    "percent": -36.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -46.2,
+    "percent": -46.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7519,11 +7519,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -54.0,
+    "percent": -53.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -51.9,
+    "percent": -51.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7546,11 +7546,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 33.9,
+    "percent": 34.3,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 33.5,
+    "percent": 34.3,
     "likelihood": 2
    },
    "calibrating": false,
@@ -7573,11 +7573,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -46.5,
+    "percent": -45.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -50.9,
+    "percent": -49.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7623,15 +7623,15 @@
    "cost_change_event": 0,
    "progress_now": -18.7,
    "tonight": {
-    "percent": -19.0,
+    "percent": -18.9,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -23.2,
+    "percent": -21.8,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -27.4,
+    "percent": -24.7,
     "likelihood": -2
    },
    "calibrating": false,
@@ -7702,17 +7702,17 @@
    "pos": "MID",
    "price": 6.6,
    "cost_change_event": 0,
-   "progress_now": -34.7,
+   "progress_now": -34.8,
    "tonight": {
     "percent": -35.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -45.3,
+    "percent": -44.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -55.3,
+    "percent": -54.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7729,7 +7729,7 @@
    "pos": "MID",
    "price": 6.5,
    "cost_change_event": 0,
-   "progress_now": -17.2,
+   "progress_now": 0.0,
    "tonight": {
     "percent": -17.5,
     "likelihood": -1
@@ -7742,7 +7742,7 @@
     "percent": -25.9,
     "likelihood": -2
    },
-   "calibrating": false,
+   "calibrating": true,
    "locked_until": "2027-01-06T22:30:07.010704Z",
    "status": "a",
    "news": "",
@@ -7785,16 +7785,16 @@
    "cost_change_event": 0,
    "progress_now": -5.1,
    "tonight": {
-    "percent": -4.9,
+    "percent": -5.1,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -2.3,
+    "percent": -4.4,
     "likelihood": -1
    },
    "night_after": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -3.8,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -7843,11 +7843,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.8,
+    "percent": 0.7,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.8,
+    "percent": 0.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -7893,7 +7893,7 @@
    "cost_change_event": 0,
    "progress_now": -8.4,
    "tonight": {
-    "percent": -8.4,
+    "percent": -7.8,
     "likelihood": -1
    },
    "next_night": {
@@ -7918,17 +7918,17 @@
    "pos": "MID",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -46.5,
+   "progress_now": -46.6,
    "tonight": {
-    "percent": -46.5,
+    "percent": -46.6,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -46.5,
+    "percent": -46.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -46.5,
+    "percent": -46.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -7972,17 +7972,17 @@
    "pos": "FWD",
    "price": 5.7,
    "cost_change_event": 0,
-   "progress_now": -134.5,
+   "progress_now": -135.1,
    "tonight": {
-    "percent": -137.9,
+    "percent": -138.0,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -187.3,
+    "percent": -188.7,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -236.7,
+    "percent": -239.5,
     "likelihood": -5
    },
    "calibrating": false,
@@ -8005,11 +8005,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -70.2,
+    "percent": -69.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -74.5,
+    "percent": -73.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -8028,15 +8028,15 @@
    "cost_change_event": 0,
    "progress_now": -5.0,
    "tonight": {
-    "percent": -5.2,
+    "percent": -5.0,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -8.8,
+    "percent": -5.0,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -12.4,
+    "percent": -5.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -8059,11 +8059,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.7,
+    "percent": 3.6,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 4.1,
+    "percent": 3.9,
     "likelihood": 1
    },
    "calibrating": false,
@@ -8086,11 +8086,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -44.4,
+    "percent": -44.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -47.8,
+    "percent": -48.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -8109,15 +8109,15 @@
    "cost_change_event": 0,
    "progress_now": -20.8,
    "tonight": {
-    "percent": -20.9,
+    "percent": -21.0,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -22.1,
+    "percent": -22.7,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -23.3,
+    "percent": -24.5,
     "likelihood": -2
    },
    "calibrating": false,
@@ -8161,17 +8161,17 @@
    "pos": "DEF",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": -6.5,
+   "progress_now": -6.6,
    "tonight": {
-    "percent": -6.6,
+    "percent": -6.9,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -7.6,
+    "percent": -10.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -8.7,
+    "percent": -14.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -8244,16 +8244,16 @@
    "cost_change_event": 0,
    "progress_now": -40.6,
    "tonight": {
-    "percent": -40.6,
+    "percent": -40.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -40.6,
-    "likelihood": -3
+    "percent": -39.0,
+    "likelihood": -2
    },
    "night_after": {
-    "percent": -40.6,
-    "likelihood": -3
+    "percent": -37.5,
+    "likelihood": -2
    },
    "calibrating": false,
    "locked_until": null,
@@ -8269,17 +8269,17 @@
    "pos": "DEF",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -44.0,
+   "progress_now": -44.1,
    "tonight": {
     "percent": -44.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -49.2,
+    "percent": -48.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -54.1,
+    "percent": -52.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -8296,17 +8296,17 @@
    "pos": "DEF",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -122.0,
+   "progress_now": -122.2,
    "tonight": {
     "percent": -122.8,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -134.5,
+    "percent": -133.9,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -146.1,
+    "percent": -144.9,
     "likelihood": -5
    },
    "calibrating": false,
@@ -8325,16 +8325,16 @@
    "cost_change_event": 0,
    "progress_now": -88.9,
    "tonight": {
-    "percent": -89.2,
+    "percent": -89.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -94.4,
-    "likelihood": -3
+    "percent": -95.8,
+    "likelihood": -4
    },
    "night_after": {
-    "percent": -99.6,
-    "likelihood": -4
+    "percent": -102.3,
+    "likelihood": -5
    },
    "calibrating": false,
    "locked_until": null,
@@ -8431,17 +8431,17 @@
    "pos": "MID",
    "price": 4.8,
    "cost_change_event": 0,
-   "progress_now": -76.9,
+   "progress_now": -77.0,
    "tonight": {
-    "percent": -76.8,
+    "percent": -77.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -74.7,
+    "percent": -76.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -72.6,
+    "percent": -76.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -8485,17 +8485,17 @@
    "pos": "MID",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": -108.4,
+   "progress_now": -108.5,
    "tonight": {
     "percent": -108.8,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -114.6,
+    "percent": -115.3,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -120.4,
+    "percent": -121.7,
     "likelihood": -5
    },
    "calibrating": false,
@@ -8518,11 +8518,11 @@
     "likelihood": -4
    },
    "next_night": {
-    "percent": -98.4,
+    "percent": -98.8,
     "likelihood": -4
    },
    "night_after": {
-    "percent": -99.1,
+    "percent": -99.9,
     "likelihood": -4
    },
    "calibrating": false,
@@ -8545,11 +8545,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -8.5,
+    "percent": -8.6,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -12.5,
+    "percent": -12.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -8599,11 +8599,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -13.1,
+    "percent": -12.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -13.0,
+    "percent": -12.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -8626,11 +8626,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -6.8,
+    "percent": -7.0,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -10.1,
+    "percent": -10.4,
     "likelihood": -1
    },
    "calibrating": false,
@@ -8649,16 +8649,16 @@
    "cost_change_event": 0,
    "progress_now": -98.2,
    "tonight": {
-    "percent": -98.5,
+    "percent": -98.2,
     "likelihood": -4
    },
    "next_night": {
-    "percent": -102.9,
-    "likelihood": -5
+    "percent": -98.2,
+    "likelihood": -4
    },
    "night_after": {
-    "percent": -107.4,
-    "likelihood": -5
+    "percent": -98.2,
+    "likelihood": -4
    },
    "calibrating": false,
    "locked_until": null,
@@ -8728,9 +8728,9 @@
    "pos": "MID",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -2.1,
+   "progress_now": -2.2,
    "tonight": {
-    "percent": -2.3,
+    "percent": -2.4,
     "likelihood": -1
    },
    "next_night": {
@@ -8809,17 +8809,17 @@
    "pos": "DEF",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -111.4,
+   "progress_now": -111.8,
    "tonight": {
-    "percent": -112.8,
+    "percent": -113.2,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -132.0,
+    "percent": -136.3,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -151.2,
+    "percent": -159.4,
     "likelihood": -5
    },
    "calibrating": false,
@@ -8846,7 +8846,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.3,
+    "percent": 0.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -8892,15 +8892,15 @@
    "cost_change_event": 0,
    "progress_now": -2.0,
    "tonight": {
-    "percent": -2.5,
+    "percent": -2.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.8,
+    "percent": -6.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -17.2,
+    "percent": -9.9,
     "likelihood": -1
    },
    "calibrating": false,
@@ -8917,17 +8917,17 @@
    "pos": "GKP",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -72.6,
+   "progress_now": -72.7,
    "tonight": {
-    "percent": -72.7,
+    "percent": -72.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -73.9,
+    "percent": -74.0,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -75.1,
+    "percent": -75.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -9027,15 +9027,15 @@
    "cost_change_event": 0,
    "progress_now": -22.8,
    "tonight": {
-    "percent": -22.7,
+    "percent": -22.8,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -22.0,
+    "percent": -22.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -21.3,
+    "percent": -21.8,
     "likelihood": -2
    },
    "calibrating": false,
@@ -9062,7 +9062,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.1,
+    "percent": 0.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -9081,15 +9081,15 @@
    "cost_change_event": 0,
    "progress_now": -2.5,
    "tonight": {
-    "percent": -3.2,
+    "percent": -3.1,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -13.7,
+    "percent": -13.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -24.2,
+    "percent": -23.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -9243,16 +9243,16 @@
    "cost_change_event": 0,
    "progress_now": -12.4,
    "tonight": {
-    "percent": -12.6,
+    "percent": -12.5,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -16.6,
+    "percent": -14.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -20.6,
-    "likelihood": -2
+    "percent": -17.2,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -9268,17 +9268,17 @@
    "pos": "MID",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": -43.9,
+   "progress_now": -44.0,
    "tonight": {
-    "percent": -45.0,
+    "percent": -44.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -60.2,
+    "percent": -58.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -75.5,
+    "percent": -72.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -9355,11 +9355,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 6.0,
+    "percent": 6.1,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.4,
+    "percent": 6.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -9378,15 +9378,15 @@
    "cost_change_event": 0,
    "progress_now": -66.8,
    "tonight": {
-    "percent": -66.9,
+    "percent": -66.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -68.6,
+    "percent": -68.0,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -70.3,
+    "percent": -69.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -9403,17 +9403,17 @@
    "pos": "MID",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": -76.4,
+   "progress_now": -75.6,
    "tonight": {
-    "percent": -76.4,
+    "percent": -75.6,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -76.4,
+    "percent": -75.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -76.4,
+    "percent": -75.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -9432,16 +9432,16 @@
    "cost_change_event": 0,
    "progress_now": -43.8,
    "tonight": {
-    "percent": -42.7,
+    "percent": -43.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -25.9,
-    "likelihood": -2
+    "percent": -43.8,
+    "likelihood": -3
    },
    "night_after": {
-    "percent": -9.1,
-    "likelihood": -1
+    "percent": -43.8,
+    "likelihood": -3
    },
    "calibrating": false,
    "locked_until": null,
@@ -9484,18 +9484,18 @@
    "pos": "MID",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -46.4,
+   "progress_now": -46.6,
    "tonight": {
-    "percent": -46.1,
+    "percent": -47.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -41.9,
+    "percent": -56.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -37.6,
-    "likelihood": -2
+    "percent": -65.6,
+    "likelihood": -3
    },
    "calibrating": false,
    "locked_until": null,
@@ -9511,17 +9511,17 @@
    "pos": "FWD",
    "price": 5.5,
    "cost_change_event": 0,
-   "progress_now": -87.4,
+   "progress_now": -87.6,
    "tonight": {
     "percent": -88.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -100.7,
+    "percent": -100.4,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -113.2,
+    "percent": -112.5,
     "likelihood": -5
    },
    "calibrating": false,
@@ -9646,17 +9646,17 @@
    "pos": "MID",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": -9.1,
+   "progress_now": -9.8,
    "tonight": {
-    "percent": -9.1,
+    "percent": -9.8,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.1,
+    "percent": -9.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -9.1,
+    "percent": -9.8,
     "likelihood": -1
    },
    "calibrating": false,
@@ -9675,15 +9675,15 @@
    "cost_change_event": 0,
    "progress_now": -9.3,
    "tonight": {
-    "percent": -9.3,
+    "percent": -9.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.3,
+    "percent": -10.2,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -9.4,
+    "percent": -11.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -9700,17 +9700,17 @@
    "pos": "MID",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": -84.7,
+   "progress_now": -85.1,
    "tonight": {
-    "percent": -84.7,
+    "percent": -85.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -84.7,
+    "percent": -85.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -84.7,
+    "percent": -85.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -9729,15 +9729,15 @@
    "cost_change_event": 0,
    "progress_now": 112.0,
    "tonight": {
-    "percent": 111.7,
+    "percent": 111.8,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 107.1,
+    "percent": 108.3,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 102.4,
+    "percent": 104.8,
     "likelihood": 5
    },
    "calibrating": false,
@@ -9756,16 +9756,16 @@
    "cost_change_event": 0,
    "progress_now": -46.9,
    "tonight": {
-    "percent": -46.9,
+    "percent": -46.6,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -46.9,
+    "percent": -40.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -46.9,
-    "likelihood": -3
+    "percent": -34.5,
+    "likelihood": -2
    },
    "calibrating": false,
    "locked_until": null,
@@ -9781,17 +9781,17 @@
    "pos": "MID",
    "price": 4.8,
    "cost_change_event": 0,
-   "progress_now": -11.4,
+   "progress_now": -11.3,
    "tonight": {
-    "percent": -11.4,
+    "percent": -11.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -11.4,
+    "percent": -11.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -11.4,
+    "percent": -11.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -9810,7 +9810,7 @@
    "cost_change_event": 0,
    "progress_now": -60.3,
    "tonight": {
-    "percent": -60.6,
+    "percent": -60.5,
     "likelihood": -3
    },
    "next_night": {
@@ -9835,17 +9835,17 @@
    "pos": "DEF",
    "price": 4.1,
    "cost_change_event": 0,
-   "progress_now": -42.9,
+   "progress_now": -43.0,
    "tonight": {
-    "percent": -43.5,
+    "percent": -43.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -50.9,
+    "percent": -50.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -58.3,
+    "percent": -57.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -9922,11 +9922,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.3,
+    "percent": 4.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 4.4,
+    "percent": 4.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -9943,17 +9943,17 @@
    "pos": "FWD",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": -53.4,
+   "progress_now": -53.6,
    "tonight": {
-    "percent": -53.7,
+    "percent": -54.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -58.4,
+    "percent": -63.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -63.1,
+    "percent": -72.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10026,7 +10026,7 @@
    "cost_change_event": 0,
    "progress_now": -24.2,
    "tonight": {
-    "percent": -20.7,
+    "percent": -21.3,
     "likelihood": -2
    },
    "next_night": {
@@ -10057,11 +10057,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -87.2,
+    "percent": -87.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -88.2,
+    "percent": -88.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10080,15 +10080,15 @@
    "cost_change_event": 0,
    "progress_now": -72.0,
    "tonight": {
-    "percent": -72.0,
+    "percent": -72.2,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -72.0,
+    "percent": -76.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -72.0,
+    "percent": -80.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10138,11 +10138,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.4,
+    "percent": 4.3,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 7.0,
+    "percent": 6.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -10159,17 +10159,17 @@
    "pos": "GKP",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -69.0,
+   "progress_now": -69.1,
    "tonight": {
     "percent": -69.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -73.1,
+    "percent": -72.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -76.8,
+    "percent": -76.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10192,11 +10192,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -0.2,
+    "likelihood": -1
    },
    "night_after": {
-    "percent": -0.2,
+    "percent": -2.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -10213,17 +10213,17 @@
    "pos": "DEF",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -98.1,
+   "progress_now": -98.2,
    "tonight": {
     "percent": -98.5,
     "likelihood": -4
    },
    "next_night": {
-    "percent": -103.9,
+    "percent": -103.6,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -109.4,
+    "percent": -108.8,
     "likelihood": -5
    },
    "calibrating": false,
@@ -10250,7 +10250,7 @@
     "likelihood": -3
    },
    "night_after": {
-    "percent": -94.1,
+    "percent": -94.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10323,15 +10323,15 @@
    "cost_change_event": 0,
    "progress_now": -1.4,
    "tonight": {
-    "percent": -1.5,
+    "percent": -1.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -2.9,
+    "percent": -2.2,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -4.4,
+    "percent": -3.1,
     "likelihood": -1
    },
    "calibrating": false,
@@ -10431,15 +10431,15 @@
    "cost_change_event": 0,
    "progress_now": -82.4,
    "tonight": {
-    "percent": -82.4,
+    "percent": -82.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -82.4,
+    "percent": -76.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -82.4,
+    "percent": -70.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10458,15 +10458,15 @@
    "cost_change_event": 0,
    "progress_now": -2.7,
    "tonight": {
-    "percent": -2.7,
+    "percent": -2.8,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -2.7,
+    "percent": -4.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -2.7,
+    "percent": -6.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -10512,15 +10512,15 @@
    "cost_change_event": 0,
    "progress_now": -26.2,
    "tonight": {
-    "percent": -26.5,
+    "percent": -26.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -30.3,
+    "percent": -28.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -34.0,
+    "percent": -30.8,
     "likelihood": -2
    },
    "calibrating": false,
@@ -10537,17 +10537,17 @@
    "pos": "FWD",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": -155.0,
+   "progress_now": -155.1,
    "tonight": {
-    "percent": -155.5,
+    "percent": -155.4,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -161.6,
+    "percent": -161.1,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -167.6,
+    "percent": -166.7,
     "likelihood": -5
    },
    "calibrating": false,
@@ -10593,15 +10593,15 @@
    "cost_change_event": 0,
    "progress_now": -13.7,
    "tonight": {
-    "percent": -13.7,
+    "percent": -13.5,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -13.7,
+    "percent": -13.5,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -13.7,
+    "percent": -13.5,
     "likelihood": -1
    },
    "calibrating": false,
@@ -10645,17 +10645,17 @@
    "pos": "FWD",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": -61.6,
+   "progress_now": -61.7,
    "tonight": {
-    "percent": -61.8,
+    "percent": -61.7,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -63.3,
+    "percent": -63.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -64.9,
+    "percent": -64.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10672,17 +10672,17 @@
    "pos": "FWD",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -105.6,
+   "progress_now": -105.7,
    "tonight": {
-    "percent": -105.9,
+    "percent": -106.0,
     "likelihood": -5
    },
    "next_night": {
-    "percent": -110.7,
+    "percent": -111.0,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -115.4,
+    "percent": -116.0,
     "likelihood": -5
    },
    "calibrating": false,
@@ -10732,11 +10732,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 1.8,
+    "percent": 1.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 1.5,
+    "percent": 1.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -10753,18 +10753,18 @@
    "pos": "MID",
    "price": 4.7,
    "cost_change_event": 0,
-   "progress_now": -70.1,
+   "progress_now": -69.7,
    "tonight": {
-    "percent": -70.1,
+    "percent": -68.7,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -70.1,
+    "percent": -51.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -70.1,
-    "likelihood": -3
+    "percent": -34.0,
+    "likelihood": -2
    },
    "calibrating": false,
    "locked_until": null,
@@ -10809,7 +10809,7 @@
    "cost_change_event": 0,
    "progress_now": -70.9,
    "tonight": {
-    "percent": -71.3,
+    "percent": -71.4,
     "likelihood": -3
    },
    "next_night": {
@@ -10836,15 +10836,15 @@
    "cost_change_event": 0,
    "progress_now": -11.4,
    "tonight": {
-    "percent": -11.2,
+    "percent": -11.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -8.7,
+    "percent": -8.5,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -6.1,
+    "percent": -5.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -10888,17 +10888,17 @@
    "pos": "MID",
    "price": 5.5,
    "cost_change_event": 0,
-   "progress_now": -9.7,
+   "progress_now": -9.8,
    "tonight": {
-    "percent": -10.6,
+    "percent": -10.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -24.5,
+    "percent": -21.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -38.4,
+    "percent": -32.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -10917,15 +10917,15 @@
    "cost_change_event": 0,
    "progress_now": -46.4,
    "tonight": {
-    "percent": -46.5,
+    "percent": -46.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -47.7,
+    "percent": -46.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -49.0,
+    "percent": -47.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -10971,15 +10971,15 @@
    "cost_change_event": 0,
    "progress_now": -27.0,
    "tonight": {
-    "percent": -27.2,
+    "percent": -27.0,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -29.5,
+    "percent": -27.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -31.8,
+    "percent": -27.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -11023,17 +11023,17 @@
    "pos": "MID",
    "price": 6.1,
    "cost_change_event": 0,
-   "progress_now": -54.2,
+   "progress_now": -54.1,
    "tonight": {
     "percent": -54.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -52.8,
+    "percent": -53.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -51.5,
+    "percent": -52.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -11077,17 +11077,17 @@
    "pos": "DEF",
    "price": 4.8,
    "cost_change_event": 0,
-   "progress_now": -2.2,
+   "progress_now": -2.3,
    "tonight": {
-    "percent": -2.3,
+    "percent": -2.5,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -3.9,
+    "percent": -5.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -5.4,
+    "percent": -8.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -11104,17 +11104,17 @@
    "pos": "DEF",
    "price": 4.2,
    "cost_change_event": 0,
-   "progress_now": -63.2,
+   "progress_now": -63.3,
    "tonight": {
-    "percent": -62.9,
+    "percent": -63.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -58.6,
+    "percent": -60.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -54.3,
+    "percent": -57.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -11131,17 +11131,17 @@
    "pos": "DEF",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": 83.2,
+   "progress_now": 83.3,
    "tonight": {
     "percent": 84.0,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 95.2,
+    "percent": 95.7,
     "likelihood": 4
    },
    "night_after": {
-    "percent": 106.5,
+    "percent": 107.4,
     "likelihood": 5
    },
    "calibrating": false,
@@ -11168,7 +11168,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 7.9,
+    "percent": 8.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -11185,17 +11185,17 @@
    "pos": "DEF",
    "price": 4.6,
    "cost_change_event": 0,
-   "progress_now": 19.1,
+   "progress_now": 19.2,
    "tonight": {
-    "percent": 20.0,
-    "likelihood": 2
+    "percent": 19.9,
+    "likelihood": 1
    },
    "next_night": {
-    "percent": 31.9,
+    "percent": 31.8,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 43.9,
+    "percent": 43.6,
     "likelihood": 3
    },
    "calibrating": false,
@@ -11239,17 +11239,17 @@
    "pos": "DEF",
    "price": 5.5,
    "cost_change_event": 0,
-   "progress_now": 59.7,
+   "progress_now": 59.9,
    "tonight": {
-    "percent": 61.8,
+    "percent": 61.5,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 92.4,
+    "percent": 88.3,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 122.9,
+    "percent": 115.1,
     "likelihood": 5
    },
    "calibrating": false,
@@ -11266,17 +11266,17 @@
    "pos": "MID",
    "price": 5.9,
    "cost_change_event": 0,
-   "progress_now": 0.4,
+   "progress_now": 0.5,
    "tonight": {
-    "percent": 0.9,
+    "percent": 0.8,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 7.3,
+    "percent": 6.2,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 13.7,
+    "percent": 11.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -11320,17 +11320,17 @@
    "pos": "MID",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": -47.2,
+   "progress_now": -47.3,
    "tonight": {
     "percent": -47.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -48.8,
+    "percent": -48.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -50.3,
+    "percent": -49.8,
     "likelihood": -3
    },
    "calibrating": false,
@@ -11380,11 +11380,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 20.9,
+    "percent": 21.0,
     "likelihood": 2
    },
    "night_after": {
-    "percent": 24.7,
+    "percent": 24.9,
     "likelihood": 2
    },
    "calibrating": false,
@@ -11536,17 +11536,17 @@
    "pos": "FWD",
    "price": 6.5,
    "cost_change_event": 0,
-   "progress_now": 141.5,
+   "progress_now": 142.2,
    "tonight": {
-    "percent": 146.5,
+    "percent": 146.3,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 218.0,
+    "percent": 214.9,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 289.6,
+    "percent": 283.5,
     "likelihood": 5
    },
    "calibrating": false,
@@ -11563,17 +11563,17 @@
    "pos": "FWD",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -58.7,
+   "progress_now": -58.9,
    "tonight": {
-    "percent": -58.9,
+    "percent": -59.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -61.4,
+    "percent": -61.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -63.8,
+    "percent": -63.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -11617,17 +11617,17 @@
    "pos": "FWD",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -43.0,
+   "progress_now": -42.9,
    "tonight": {
-    "percent": -43.0,
+    "percent": -42.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -43.0,
+    "percent": -42.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -43.0,
+    "percent": -42.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -11644,17 +11644,17 @@
    "pos": "GKP",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": 91.6,
+   "progress_now": 91.8,
    "tonight": {
     "percent": 92.7,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 108.7,
+    "percent": 108.4,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 124.7,
+    "percent": 124.1,
     "likelihood": 5
    },
    "calibrating": false,
@@ -11671,17 +11671,17 @@
    "pos": "DEF",
    "price": 4.5,
    "cost_change_event": 0,
-   "progress_now": 56.5,
+   "progress_now": 56.6,
    "tonight": {
-    "percent": 57.6,
+    "percent": 57.5,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 72.7,
+    "percent": 72.8,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 87.9,
+    "percent": 88.0,
     "likelihood": 3
    },
    "calibrating": false,
@@ -11725,17 +11725,17 @@
    "pos": "MID",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -53.0,
+   "progress_now": -53.1,
    "tonight": {
-    "percent": -53.0,
+    "percent": -53.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -53.0,
+    "percent": -53.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -53.0,
+    "percent": -53.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -11752,17 +11752,17 @@
    "pos": "GKP",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -12.2,
+   "progress_now": -12.1,
    "tonight": {
-    "percent": -12.6,
+    "percent": -12.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -19.0,
+    "percent": -16.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -25.4,
+    "percent": -20.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -11779,17 +11779,17 @@
    "pos": "GKP",
    "price": 4.0,
    "cost_change_event": 0,
-   "progress_now": -95.4,
+   "progress_now": -95.5,
    "tonight": {
-    "percent": -95.7,
+    "percent": -95.8,
     "likelihood": -4
    },
    "next_night": {
-    "percent": -100.5,
+    "percent": -101.0,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -105.4,
+    "percent": -106.1,
     "likelihood": -5
    },
    "calibrating": false,
@@ -11893,11 +11893,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 54.7,
+    "percent": 54.5,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 59.0,
+    "percent": 58.7,
     "likelihood": 3
    },
    "calibrating": false,
@@ -11916,16 +11916,16 @@
    "cost_change_event": 0,
    "progress_now": -93.4,
    "tonight": {
-    "percent": -93.7,
+    "percent": -93.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -97.0,
-    "likelihood": -4
+    "percent": -93.4,
+    "likelihood": -3
    },
    "night_after": {
-    "percent": -100.4,
-    "likelihood": -5
+    "percent": -93.4,
+    "likelihood": -3
    },
    "calibrating": false,
    "locked_until": null,
@@ -11941,17 +11941,17 @@
    "pos": "GKP",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -76.3,
+   "progress_now": -76.4,
    "tonight": {
     "percent": -76.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -77.4,
+    "percent": -77.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -78.4,
+    "percent": -78.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12049,17 +12049,17 @@
    "pos": "DEF",
    "price": 6.4,
    "cost_change_event": 0,
-   "progress_now": -91.8,
+   "progress_now": -91.9,
    "tonight": {
     "percent": -92.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -96.9,
+    "percent": -96.7,
     "likelihood": -4
    },
    "night_after": {
-    "percent": -101.7,
+    "percent": -101.3,
     "likelihood": -5
    },
    "calibrating": false,
@@ -12078,16 +12078,16 @@
    "cost_change_event": 0,
    "progress_now": -9.5,
    "tonight": {
-    "percent": -9.3,
+    "percent": -9.1,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -5.8,
+    "percent": -3.4,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -2.3,
-    "likelihood": -1
+    "percent": 0.2,
+    "likelihood": 1
    },
    "calibrating": false,
    "locked_until": null,
@@ -12109,11 +12109,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -47.6,
+    "percent": -47.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -52.6,
+    "percent": -52.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12140,7 +12140,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.4,
+    "percent": 2.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -12211,17 +12211,17 @@
    "pos": "DEF",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": 23.1,
+   "progress_now": 23.3,
    "tonight": {
-    "percent": 24.3,
+    "percent": 24.4,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 42.1,
+    "percent": 44.0,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 59.9,
+    "percent": 63.6,
     "likelihood": 3
    },
    "calibrating": false,
@@ -12265,13 +12265,13 @@
    "pos": "DEF",
    "price": 4.8,
    "cost_change_event": 0,
-   "progress_now": -24.5,
+   "progress_now": -24.3,
    "tonight": {
-    "percent": -23.1,
+    "percent": -23.5,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -3.1,
+    "percent": -9.7,
     "likelihood": -1
    },
    "night_after": {
@@ -12325,11 +12325,11 @@
     "likelihood": -5
    },
    "next_night": {
-    "percent": -150.5,
+    "percent": -149.4,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -149.9,
+    "percent": -147.8,
     "likelihood": -5
    },
    "calibrating": false,
@@ -12352,11 +12352,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 47.5,
+    "percent": 47.7,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 45.1,
+    "percent": 45.5,
     "likelihood": 3
    },
    "calibrating": false,
@@ -12379,11 +12379,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -77.6,
+    "percent": -77.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -70.0,
+    "percent": -69.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12402,15 +12402,15 @@
    "cost_change_event": 0,
    "progress_now": 14.1,
    "tonight": {
-    "percent": 14.2,
+    "percent": 14.1,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 15.1,
+    "percent": 14.7,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 16.0,
+    "percent": 15.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -12429,15 +12429,15 @@
    "cost_change_event": 0,
    "progress_now": -26.9,
    "tonight": {
-    "percent": -27.5,
+    "percent": -27.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -36.1,
+    "percent": -36.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -44.7,
+    "percent": -44.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12460,11 +12460,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -21.2,
+    "percent": -20.9,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -21.9,
+    "percent": -21.4,
     "likelihood": -2
    },
    "calibrating": false,
@@ -12481,17 +12481,17 @@
    "pos": "MID",
    "price": 5.4,
    "cost_change_event": 0,
-   "progress_now": 5.9,
+   "progress_now": 6.0,
    "tonight": {
     "percent": 6.1,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 8.8,
+    "percent": 8.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 11.5,
+    "percent": 11.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -12535,17 +12535,17 @@
    "pos": "MID",
    "price": 4.8,
    "cost_change_event": 0,
-   "progress_now": -44.4,
+   "progress_now": -44.5,
    "tonight": {
-    "percent": -44.6,
+    "percent": -44.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -46.9,
+    "percent": -49.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -49.2,
+    "percent": -54.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12616,17 +12616,17 @@
    "pos": "MID",
    "price": 6.4,
    "cost_change_event": 0,
-   "progress_now": -0.9,
+   "progress_now": -0.8,
    "tonight": {
-    "percent": -0.4,
+    "percent": -0.2,
     "likelihood": -1
    },
    "next_night": {
-    "percent": 0.5,
+    "percent": 0.6,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 1.0,
+    "percent": 1.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -12643,17 +12643,17 @@
    "pos": "MID",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -86.3,
+   "progress_now": -86.4,
    "tonight": {
-    "percent": -86.3,
+    "percent": -86.6,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -86.3,
+    "percent": -90.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -86.3,
+    "percent": -93.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12672,15 +12672,15 @@
    "cost_change_event": 0,
    "progress_now": -76.7,
    "tonight": {
-    "percent": -77.1,
+    "percent": -76.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -82.5,
+    "percent": -79.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -87.9,
+    "percent": -82.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12726,15 +12726,15 @@
    "cost_change_event": 0,
    "progress_now": -3.5,
    "tonight": {
-    "percent": -3.5,
+    "percent": -3.8,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -3.5,
+    "percent": -9.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -3.5,
+    "percent": -14.5,
     "likelihood": -1
    },
    "calibrating": false,
@@ -12761,8 +12761,8 @@
     "likelihood": 0
    },
    "night_after": {
-    "percent": -0.1,
-    "likelihood": -1
+    "percent": -0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -12832,17 +12832,17 @@
    "pos": "MID",
    "price": 8.0,
    "cost_change_event": 0,
-   "progress_now": -97.5,
+   "progress_now": -97.6,
    "tonight": {
     "percent": -98.2,
     "likelihood": -4
    },
    "next_night": {
-    "percent": -108.0,
+    "percent": -107.8,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -117.9,
+    "percent": -117.5,
     "likelihood": -5
    },
    "calibrating": false,
@@ -12940,17 +12940,17 @@
    "pos": "MID",
    "price": 6.8,
    "cost_change_event": 0,
-   "progress_now": 63.1,
+   "progress_now": 63.0,
    "tonight": {
     "percent": 62.3,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 49.9,
+    "percent": 49.1,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 37.5,
+    "percent": 36.0,
     "likelihood": 2
    },
    "calibrating": false,
@@ -12967,17 +12967,17 @@
    "pos": "MID",
    "price": 5.6,
    "cost_change_event": 0,
-   "progress_now": -62.4,
+   "progress_now": -62.5,
    "tonight": {
-    "percent": -63.4,
+    "percent": -63.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -77.7,
+    "percent": -77.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -92.1,
+    "percent": -91.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -12994,17 +12994,17 @@
    "pos": "GKP",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": -33.1,
+   "progress_now": -33.4,
    "tonight": {
-    "percent": -34.7,
+    "percent": -34.6,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -56.6,
+    "percent": -56.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -78.5,
+    "percent": -78.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13021,17 +13021,17 @@
    "pos": "GKP",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -41.3,
+   "progress_now": -40.9,
    "tonight": {
-    "percent": -41.3,
+    "percent": -40.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -41.3,
+    "percent": -40.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -41.3,
+    "percent": -40.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13050,15 +13050,15 @@
    "cost_change_event": 0,
    "progress_now": -15.8,
    "tonight": {
-    "percent": -15.8,
+    "percent": -15.7,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -15.4,
+    "percent": -15.2,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -15.1,
+    "percent": -14.6,
     "likelihood": -1
    },
    "calibrating": false,
@@ -13075,17 +13075,17 @@
    "pos": "DEF",
    "price": 5.8,
    "cost_change_event": 0,
-   "progress_now": -17.7,
+   "progress_now": -17.6,
    "tonight": {
     "percent": -17.5,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -15.0,
+    "percent": -14.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -12.5,
+    "percent": -11.9,
     "likelihood": -1
    },
    "calibrating": false,
@@ -13108,11 +13108,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -54.8,
+    "percent": -54.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -56.4,
+    "percent": -55.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13129,17 +13129,17 @@
    "pos": "DEF",
    "price": 5.4,
    "cost_change_event": 0,
-   "progress_now": -8.4,
+   "progress_now": -8.3,
    "tonight": {
-    "percent": -8.3,
+    "percent": -8.1,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -6.6,
+    "percent": -4.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -5.0,
+    "percent": -0.1,
     "likelihood": -1
    },
    "calibrating": false,
@@ -13156,17 +13156,17 @@
    "pos": "DEF",
    "price": 5.5,
    "cost_change_event": 0,
-   "progress_now": -19.1,
+   "progress_now": -19.2,
    "tonight": {
     "percent": -19.9,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -30.7,
+    "percent": -30.8,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -41.4,
+    "percent": -41.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13185,15 +13185,15 @@
    "cost_change_event": 0,
    "progress_now": -53.0,
    "tonight": {
-    "percent": -53.1,
+    "percent": -53.2,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -54.7,
+    "percent": -56.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -56.3,
+    "percent": -60.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13216,11 +13216,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.6,
+    "percent": 0.7,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.1,
+    "percent": 0.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -13264,18 +13264,18 @@
    "pos": "DEF",
    "price": 4.2,
    "cost_change_event": 0,
-   "progress_now": -3.4,
+   "progress_now": -3.5,
    "tonight": {
-    "percent": -3.2,
+    "percent": -3.5,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -0.7,
+    "percent": -3.5,
     "likelihood": -1
    },
    "night_after": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -3.5,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -13293,15 +13293,15 @@
    "cost_change_event": 0,
    "progress_now": -45.6,
    "tonight": {
-    "percent": -45.6,
+    "percent": -46.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -45.6,
+    "percent": -53.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -45.6,
+    "percent": -61.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13324,11 +13324,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.8,
+    "percent": -9.9,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -11.9,
+    "percent": -12.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -13351,11 +13351,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -28.8,
+    "percent": -28.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -32.8,
+    "percent": -31.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -13372,17 +13372,17 @@
    "pos": "MID",
    "price": 7.4,
    "cost_change_event": 0,
-   "progress_now": -62.2,
+   "progress_now": -62.3,
    "tonight": {
     "percent": -62.7,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -69.9,
+    "percent": -70.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -77.0,
+    "percent": -77.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13405,11 +13405,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.4,
+    "percent": 2.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": -8.0,
+    "percent": -7.2,
     "likelihood": -1
    },
    "calibrating": false,
@@ -13482,15 +13482,15 @@
    "cost_change_event": 0,
    "progress_now": -60.9,
    "tonight": {
-    "percent": -61.0,
+    "percent": -60.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -62.3,
+    "percent": -60.9,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -63.6,
+    "percent": -60.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13617,16 +13617,16 @@
    "cost_change_event": 0,
    "progress_now": 45.3,
    "tonight": {
-    "percent": 45.3,
-    "likelihood": 3
-   },
-   "next_night": {
     "percent": 45.0,
     "likelihood": 3
    },
-   "night_after": {
-    "percent": 44.7,
+   "next_night": {
+    "percent": 41.1,
     "likelihood": 3
+   },
+   "night_after": {
+    "percent": 37.2,
+    "likelihood": 2
    },
    "calibrating": false,
    "locked_until": null,
@@ -13648,11 +13648,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 9.7,
+    "percent": 9.1,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 11.3,
+    "percent": 10.1,
     "likelihood": 1
    },
    "calibrating": false,
@@ -13675,11 +13675,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.5,
+    "percent": 4.1,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.3,
+    "percent": 7.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -13706,7 +13706,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.1,
+    "percent": 6.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -13725,16 +13725,16 @@
    "cost_change_event": 0,
    "progress_now": -21.4,
    "tonight": {
-    "percent": -21.2,
+    "percent": -21.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -18.2,
-    "likelihood": -1
+    "percent": -21.4,
+    "likelihood": -2
    },
    "night_after": {
-    "percent": -15.1,
-    "likelihood": -1
+    "percent": -21.4,
+    "likelihood": -2
    },
    "calibrating": false,
    "locked_until": null,
@@ -13804,17 +13804,17 @@
    "pos": "MID",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -92.3,
+   "progress_now": -92.5,
    "tonight": {
     "percent": -93.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -102.6,
+    "percent": -101.0,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -112.2,
+    "percent": -109.1,
     "likelihood": -5
    },
    "calibrating": false,
@@ -13837,11 +13837,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.5,
+    "percent": 3.3,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.7,
+    "percent": 3.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -13860,15 +13860,15 @@
    "cost_change_event": 0,
    "progress_now": -26.1,
    "tonight": {
-    "percent": -26.3,
+    "percent": -26.2,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -28.3,
+    "percent": -27.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -30.4,
+    "percent": -29.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -13885,17 +13885,17 @@
    "pos": "MID",
    "price": 4.6,
    "cost_change_event": 0,
-   "progress_now": -62.6,
+   "progress_now": -62.7,
    "tonight": {
-    "percent": -62.7,
+    "percent": -62.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -65.1,
+    "percent": -67.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -67.4,
+    "percent": -71.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13912,17 +13912,17 @@
    "pos": "GKP",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -39.7,
+   "progress_now": -39.6,
    "tonight": {
-    "percent": -39.7,
+    "percent": -39.6,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -39.7,
+    "percent": -39.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -39.7,
+    "percent": -39.6,
     "likelihood": -2
    },
    "calibrating": false,
@@ -13945,11 +13945,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -84.9,
+    "percent": -85.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -86.0,
+    "percent": -86.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -13993,9 +13993,9 @@
    "pos": "GKP",
    "price": 4.0,
    "cost_change_event": 0,
-   "progress_now": -3.3,
+   "progress_now": -3.2,
    "tonight": {
-    "percent": -2.9,
+    "percent": -3.0,
     "likelihood": -1
    },
    "next_night": {
@@ -14020,17 +14020,17 @@
    "pos": "MID",
    "price": 5.7,
    "cost_change_event": 0,
-   "progress_now": -18.8,
+   "progress_now": -18.9,
    "tonight": {
     "percent": -19.0,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -21.8,
+    "percent": -21.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -24.5,
+    "percent": -23.7,
     "likelihood": -2
    },
    "calibrating": false,
@@ -14053,11 +14053,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.3,
+    "percent": 0.4,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.2,
+    "percent": 0.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -14080,11 +14080,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": 0.1,
+    "likelihood": 1
    },
    "night_after": {
-    "percent": -2.5,
+    "percent": -1.8,
     "likelihood": -1
    },
    "calibrating": false,
@@ -14107,11 +14107,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -5.5,
+    "percent": -5.6,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -5.0,
+    "percent": -5.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -14134,11 +14134,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -2.1,
+    "percent": -2.0,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -3.4,
+    "percent": -3.1,
     "likelihood": -1
    },
    "calibrating": false,
@@ -14157,15 +14157,15 @@
    "cost_change_event": 0,
    "progress_now": -53.0,
    "tonight": {
-    "percent": -53.0,
+    "percent": -53.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -53.6,
+    "percent": -54.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -54.2,
+    "percent": -55.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14184,15 +14184,15 @@
    "cost_change_event": 0,
    "progress_now": -63.6,
    "tonight": {
-    "percent": -63.2,
+    "percent": -63.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -58.0,
+    "percent": -59.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -52.8,
+    "percent": -55.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14242,11 +14242,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -2.2,
+    "percent": -2.1,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -2.1,
+    "percent": -2.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -14265,15 +14265,15 @@
    "cost_change_event": 0,
    "progress_now": -64.1,
    "tonight": {
-    "percent": -64.6,
+    "percent": -64.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -71.2,
+    "percent": -67.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -77.9,
+    "percent": -70.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14317,17 +14317,17 @@
    "pos": "MID",
    "price": 11.7,
    "cost_change_event": 0,
-   "progress_now": 135.6,
+   "progress_now": 135.7,
    "tonight": {
     "percent": 136.0,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 141.6,
+    "percent": 142.4,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 147.1,
+    "percent": 148.8,
     "likelihood": 5
    },
    "calibrating": false,
@@ -14344,17 +14344,17 @@
    "pos": "MID",
    "price": 7.5,
    "cost_change_event": 0,
-   "progress_now": -34.0,
+   "progress_now": -34.1,
    "tonight": {
     "percent": -34.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -40.8,
+    "percent": -40.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -47.1,
+    "percent": -47.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14371,17 +14371,17 @@
    "pos": "MID",
    "price": 7.7,
    "cost_change_event": 0,
-   "progress_now": -76.0,
+   "progress_now": -76.1,
    "tonight": {
-    "percent": -77.1,
+    "percent": -77.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -92.6,
+    "percent": -92.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -108.2,
+    "percent": -107.5,
     "likelihood": -5
    },
    "calibrating": false,
@@ -14398,17 +14398,17 @@
    "pos": "MID",
    "price": 6.8,
    "cost_change_event": 0,
-   "progress_now": 124.6,
+   "progress_now": 124.7,
    "tonight": {
     "percent": 125.2,
     "likelihood": 5
    },
    "next_night": {
-    "percent": 132.7,
+    "percent": 133.2,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 140.3,
+    "percent": 141.3,
     "likelihood": 5
    },
    "calibrating": false,
@@ -14431,7 +14431,7 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.1,
+    "percent": 2.2,
     "likelihood": 1
    },
    "night_after": {
@@ -14458,7 +14458,7 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -20.9,
+    "percent": -21.0,
     "likelihood": -2
    },
    "night_after": {
@@ -14485,11 +14485,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -82.6,
+    "percent": -81.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -82.6,
+    "percent": -81.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14506,17 +14506,17 @@
    "pos": "MID",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": -53.9,
+   "progress_now": -53.8,
    "tonight": {
-    "percent": -53.9,
+    "percent": -53.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -53.9,
+    "percent": -53.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -53.9,
+    "percent": -53.8,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14614,17 +14614,17 @@
    "pos": "MID",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -26.1,
+   "progress_now": -26.2,
    "tonight": {
-    "percent": -26.3,
+    "percent": -26.5,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -28.7,
+    "percent": -31.4,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -31.1,
+    "percent": -36.3,
     "likelihood": -2
    },
    "calibrating": false,
@@ -14643,15 +14643,15 @@
    "cost_change_event": 0,
    "progress_now": -66.8,
    "tonight": {
-    "percent": -67.1,
+    "percent": -67.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -71.2,
+    "percent": -70.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -75.3,
+    "percent": -73.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14674,11 +14674,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -16.2,
+    "percent": -15.9,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -17.0,
+    "percent": -16.6,
     "likelihood": -1
    },
    "calibrating": false,
@@ -14697,15 +14697,15 @@
    "cost_change_event": 0,
    "progress_now": -55.7,
    "tonight": {
-    "percent": -56.2,
+    "percent": -56.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -64.0,
+    "percent": -62.4,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -71.8,
+    "percent": -68.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14803,17 +14803,17 @@
    "pos": "MID",
    "price": 5.5,
    "cost_change_event": 0,
-   "progress_now": -79.5,
+   "progress_now": -79.6,
    "tonight": {
-    "percent": -79.4,
+    "percent": -79.6,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -77.9,
+    "percent": -79.6,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -76.4,
+    "percent": -79.6,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14832,15 +14832,15 @@
    "cost_change_event": 0,
    "progress_now": -69.8,
    "tonight": {
-    "percent": -69.8,
+    "percent": -69.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -69.8,
+    "percent": -70.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -69.8,
+    "percent": -71.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14911,17 +14911,17 @@
    "pos": "DEF",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": 20.6,
+   "progress_now": 20.5,
    "tonight": {
     "percent": 20.2,
     "likelihood": 2
    },
    "next_night": {
-    "percent": 15.8,
+    "percent": 15.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 11.3,
+    "percent": 10.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -14940,15 +14940,15 @@
    "cost_change_event": 0,
    "progress_now": -45.3,
    "tonight": {
-    "percent": -45.5,
+    "percent": -45.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -47.4,
+    "percent": -46.8,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -49.4,
+    "percent": -48.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -14971,11 +14971,11 @@
     "likelihood": -5
    },
    "next_night": {
-    "percent": -104.3,
+    "percent": -104.5,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -105.7,
+    "percent": -106.1,
     "likelihood": -5
    },
    "calibrating": false,
@@ -14998,11 +14998,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 13.3,
+    "percent": 13.2,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 13.6,
+    "percent": 13.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15025,11 +15025,11 @@
     "likelihood": 5
    },
    "next_night": {
-    "percent": 113.8,
+    "percent": 113.5,
     "likelihood": 5
    },
    "night_after": {
-    "percent": 113.5,
+    "percent": 112.9,
     "likelihood": 5
    },
    "calibrating": false,
@@ -15048,15 +15048,15 @@
    "cost_change_event": 0,
    "progress_now": -18.3,
    "tonight": {
-    "percent": -18.6,
+    "percent": -18.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -23.5,
+    "percent": -20.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -28.3,
+    "percent": -22.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -15100,17 +15100,17 @@
    "pos": "MID",
    "price": 6.7,
    "cost_change_event": 0,
-   "progress_now": 55.9,
+   "progress_now": 56.1,
    "tonight": {
-    "percent": 57.3,
+    "percent": 57.2,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 78.2,
+    "percent": 76.7,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 99.0,
+    "percent": 96.1,
     "likelihood": 4
    },
    "calibrating": false,
@@ -15133,11 +15133,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -12.6,
+    "percent": -12.9,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -14.7,
+    "percent": -15.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -15214,11 +15214,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 1.0,
+    "percent": 0.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 1.1,
+    "percent": 1.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15241,11 +15241,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.3,
+    "percent": 0.2,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.4,
+    "percent": 0.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15264,15 +15264,15 @@
    "cost_change_event": 0,
    "progress_now": -7.5,
    "tonight": {
-    "percent": -7.6,
+    "percent": -7.5,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.1,
+    "percent": -8.3,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -10.6,
+    "percent": -9.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -15289,17 +15289,17 @@
    "pos": "MID",
    "price": 5.6,
    "cost_change_event": 0,
-   "progress_now": -45.2,
+   "progress_now": -45.4,
    "tonight": {
-    "percent": -45.2,
+    "percent": -46.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -45.2,
+    "percent": -57.0,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -45.2,
+    "percent": -68.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -15407,7 +15407,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 5.0,
+    "percent": 5.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15478,17 +15478,17 @@
    "pos": "GKP",
    "price": 5.0,
    "cost_change_event": 0,
-   "progress_now": 8.3,
+   "progress_now": 8.2,
    "tonight": {
     "percent": 8.2,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 7.1,
+    "percent": 7.2,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.0,
+    "percent": 6.3,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15505,18 +15505,18 @@
    "pos": "DEF",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -89.8,
+   "progress_now": -89.9,
    "tonight": {
-    "percent": -90.1,
+    "percent": -90.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -94.4,
-    "likelihood": -3
+    "percent": -97.3,
+    "likelihood": -4
    },
    "night_after": {
-    "percent": -98.6,
-    "likelihood": -4
+    "percent": -104.3,
+    "likelihood": -5
    },
    "calibrating": false,
    "locked_until": null,
@@ -15565,11 +15565,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 56.7,
+    "percent": 57.1,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 56.3,
+    "percent": 57.2,
     "likelihood": 3
    },
    "calibrating": false,
@@ -15596,7 +15596,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 1.8,
+    "percent": 1.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15646,11 +15646,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.6,
+    "percent": 2.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.6,
+    "percent": 2.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15677,7 +15677,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.3,
+    "percent": 0.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15727,11 +15727,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.4,
+    "percent": 0.5,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.4,
+    "percent": 0.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -15748,17 +15748,17 @@
    "pos": "FWD",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": 65.7,
+   "progress_now": 65.8,
    "tonight": {
     "percent": 65.9,
     "likelihood": 3
    },
    "next_night": {
-    "percent": 68.0,
+    "percent": 68.4,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 70.1,
+    "percent": 70.9,
     "likelihood": 3
    },
    "calibrating": false,
@@ -15775,17 +15775,17 @@
    "pos": "DEF",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -68.0,
+   "progress_now": -68.1,
    "tonight": {
-    "percent": -68.6,
+    "percent": -68.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -77.0,
+    "percent": -76.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -85.3,
+    "percent": -84.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -15808,11 +15808,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -49.6,
+    "percent": -49.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -48.6,
+    "percent": -47.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -15831,15 +15831,15 @@
    "cost_change_event": 0,
    "progress_now": -74.2,
    "tonight": {
-    "percent": -73.8,
+    "percent": -74.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -67.0,
+    "percent": -69.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -60.3,
+    "percent": -64.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -15856,17 +15856,17 @@
    "pos": "DEF",
    "price": 4.7,
    "cost_change_event": 0,
-   "progress_now": -10.3,
+   "progress_now": -10.4,
    "tonight": {
-    "percent": -10.7,
+    "percent": -10.6,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -15.2,
+    "percent": -14.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -19.8,
+    "percent": -19.0,
     "likelihood": -1
    },
    "calibrating": false,
@@ -15910,17 +15910,17 @@
    "pos": "DEF",
    "price": 5.4,
    "cost_change_event": 0,
-   "progress_now": -54.6,
+   "progress_now": -54.5,
    "tonight": {
     "percent": -54.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -53.6,
+    "percent": -53.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -52.6,
+    "percent": -52.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -15943,11 +15943,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.1,
+    "percent": -9.2,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -8.0,
+    "percent": -8.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -15966,15 +15966,15 @@
    "cost_change_event": 0,
    "progress_now": -20.6,
    "tonight": {
-    "percent": -20.8,
+    "percent": -20.7,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -23.1,
+    "percent": -22.5,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -25.4,
+    "percent": -24.3,
     "likelihood": -2
    },
    "calibrating": false,
@@ -15997,11 +15997,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 6.9,
+    "percent": 6.8,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.4,
+    "percent": 6.2,
     "likelihood": 1
    },
    "calibrating": false,
@@ -16055,8 +16055,8 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": 0.1,
+    "likelihood": 1
    },
    "calibrating": false,
    "locked_until": null,
@@ -16101,15 +16101,15 @@
    "cost_change_event": 0,
    "progress_now": -62.9,
    "tonight": {
-    "percent": -62.9,
+    "percent": -63.4,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -62.9,
+    "percent": -72.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -62.9,
+    "percent": -80.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16153,17 +16153,17 @@
    "pos": "MID",
    "price": 7.9,
    "cost_change_event": 0,
-   "progress_now": -28.0,
+   "progress_now": -28.1,
    "tonight": {
     "percent": -28.5,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -35.7,
+    "percent": -35.5,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -42.9,
+    "percent": -42.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16182,15 +16182,15 @@
    "cost_change_event": 0,
    "progress_now": -29.3,
    "tonight": {
-    "percent": -28.9,
+    "percent": -29.0,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -24.1,
+    "percent": -24.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -19.2,
+    "percent": -19.6,
     "likelihood": -1
    },
    "calibrating": false,
@@ -16217,7 +16217,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 8.0,
+    "percent": 7.9,
     "likelihood": 1
    },
    "calibrating": false,
@@ -16342,17 +16342,17 @@
    "pos": "MID",
    "price": 4.6,
    "cost_change_event": 0,
-   "progress_now": -20.8,
+   "progress_now": -20.7,
    "tonight": {
-    "percent": -20.6,
+    "percent": -20.3,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -17.3,
+    "percent": -13.8,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -14.0,
+    "percent": -7.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -16375,11 +16375,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 3.4,
+    "percent": 3.6,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.1,
+    "percent": 3.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -16402,11 +16402,11 @@
     "likelihood": -3
    },
    "next_night": {
-    "percent": -45.6,
+    "percent": -45.5,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -48.0,
+    "percent": -47.7,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16433,7 +16433,7 @@
     "likelihood": -1
    },
    "night_after": {
-    "percent": -5.4,
+    "percent": -1.8,
     "likelihood": -1
    },
    "calibrating": false,
@@ -16483,11 +16483,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 2.9,
+    "percent": 3.1,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.5,
+    "percent": 3.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -16504,17 +16504,17 @@
    "pos": "DEF",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": -78.6,
+   "progress_now": -78.5,
    "tonight": {
-    "percent": -78.4,
+    "percent": -78.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -76.6,
+    "percent": -77.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -74.8,
+    "percent": -77.0,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16585,17 +16585,17 @@
    "pos": "DEF",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": -0.9,
+   "progress_now": -1.0,
    "tonight": {
-    "percent": -1.5,
+    "percent": -1.4,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -10.1,
+    "percent": -9.4,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -18.7,
+    "percent": -17.3,
     "likelihood": -1
    },
    "calibrating": false,
@@ -16641,15 +16641,15 @@
    "cost_change_event": 0,
    "progress_now": -24.2,
    "tonight": {
-    "percent": -24.2,
+    "percent": -24.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -24.1,
+    "percent": -27.2,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -24.0,
+    "percent": -30.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -16693,17 +16693,17 @@
    "pos": "MID",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": -14.7,
+   "progress_now": -14.8,
    "tonight": {
-    "percent": -15.2,
+    "percent": -15.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": -22.8,
+    "percent": -23.6,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -30.4,
+    "percent": -31.9,
     "likelihood": -2
    },
    "calibrating": false,
@@ -16749,15 +16749,15 @@
    "cost_change_event": 0,
    "progress_now": -38.4,
    "tonight": {
-    "percent": -38.6,
+    "percent": -38.5,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -41.3,
+    "percent": -41.0,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -44.1,
+    "percent": -43.4,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16780,11 +16780,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -9.8,
+    "percent": -9.7,
     "likelihood": -1
    },
    "night_after": {
-    "percent": -8.9,
+    "percent": -8.7,
     "likelihood": -1
    },
    "calibrating": false,
@@ -16828,17 +16828,17 @@
    "pos": "DEF",
    "price": 5.6,
    "cost_change_event": 0,
-   "progress_now": -52.7,
+   "progress_now": -52.8,
    "tonight": {
     "percent": -52.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -55.1,
+    "percent": -55.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -57.4,
+    "percent": -57.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16861,11 +16861,11 @@
     "likelihood": 2
    },
    "next_night": {
-    "percent": 19.1,
+    "percent": 19.2,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 17.6,
+    "percent": 17.7,
     "likelihood": 1
    },
    "calibrating": false,
@@ -16915,11 +16915,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 60.9,
+    "percent": 61.3,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 58.7,
+    "percent": 59.6,
     "likelihood": 3
    },
    "calibrating": false,
@@ -16946,7 +16946,7 @@
     "likelihood": -3
    },
    "night_after": {
-    "percent": -66.7,
+    "percent": -66.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -16992,15 +16992,15 @@
    "cost_change_event": 0,
    "progress_now": -59.2,
    "tonight": {
-    "percent": -59.4,
+    "percent": -59.2,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -61.4,
+    "percent": -59.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -63.4,
+    "percent": -59.2,
     "likelihood": -3
    },
    "calibrating": false,
@@ -17054,7 +17054,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 3.3,
+    "percent": 3.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -17073,15 +17073,15 @@
    "cost_change_event": 0,
    "progress_now": -63.3,
    "tonight": {
-    "percent": -63.7,
+    "percent": -63.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -69.2,
+    "percent": -63.3,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -74.7,
+    "percent": -63.3,
     "likelihood": -3
    },
    "calibrating": false,
@@ -17108,7 +17108,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.2,
+    "percent": 0.1,
     "likelihood": 1
    },
    "calibrating": false,
@@ -17152,17 +17152,17 @@
    "pos": "MID",
    "price": 6.4,
    "cost_change_event": 0,
-   "progress_now": -88.4,
+   "progress_now": -88.8,
    "tonight": {
-    "percent": -91.0,
+    "percent": -91.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -128.8,
+    "percent": -129.6,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -166.5,
+    "percent": -168.1,
     "likelihood": -5
    },
    "calibrating": false,
@@ -17206,18 +17206,18 @@
    "pos": "MID",
    "price": 5.6,
    "cost_change_event": 0,
-   "progress_now": -36.0,
+   "progress_now": -35.8,
    "tonight": {
     "percent": -35.4,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -26.2,
+    "percent": -28.9,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -17.0,
-    "likelihood": -1
+    "percent": -22.3,
+    "likelihood": -2
    },
    "calibrating": false,
    "locked_until": null,
@@ -17235,15 +17235,15 @@
    "cost_change_event": 0,
    "progress_now": 12.3,
    "tonight": {
-    "percent": 12.0,
+    "percent": 12.1,
     "likelihood": 1
    },
    "next_night": {
-    "percent": 7.4,
+    "percent": 7.8,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 2.8,
+    "percent": 3.4,
     "likelihood": 1
    },
    "calibrating": false,
@@ -17341,17 +17341,17 @@
    "pos": "MID",
    "price": 5.2,
    "cost_change_event": 0,
-   "progress_now": -68.7,
+   "progress_now": -68.8,
    "tonight": {
-    "percent": -68.7,
+    "percent": -69.2,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -68.7,
+    "percent": -76.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -68.7,
+    "percent": -83.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -17397,15 +17397,15 @@
    "cost_change_event": 0,
    "progress_now": -91.6,
    "tonight": {
-    "percent": -93.6,
+    "percent": -92.5,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -121.6,
+    "percent": -106.3,
     "likelihood": -5
    },
    "night_after": {
-    "percent": -149.6,
+    "percent": -120.2,
     "likelihood": -5
    },
    "calibrating": false,
@@ -17424,15 +17424,15 @@
    "cost_change_event": 0,
    "progress_now": -24.8,
    "tonight": {
-    "percent": -24.7,
+    "percent": -24.6,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -23.2,
+    "percent": -22.4,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -21.6,
+    "percent": -20.2,
     "likelihood": -2
    },
    "calibrating": false,
@@ -17476,7 +17476,7 @@
    "pos": "MID",
    "price": 4.3,
    "cost_change_event": 0,
-   "progress_now": -73.4,
+   "progress_now": -73.5,
    "tonight": {
     "percent": -73.7,
     "likelihood": -3
@@ -17509,11 +17509,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -20.2,
+    "percent": -20.7,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -23.4,
+    "percent": -24.4,
     "likelihood": -2
    },
    "calibrating": false,
@@ -17671,7 +17671,7 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.2,
+    "percent": 0.1,
     "likelihood": 1
    },
    "night_after": {
@@ -17725,7 +17725,7 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 4.2,
+    "percent": 4.1,
     "likelihood": 1
    },
    "night_after": {
@@ -17752,11 +17752,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 6.2,
+    "percent": 6.0,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.3,
+    "percent": 6.0,
     "likelihood": 1
    },
    "calibrating": false,
@@ -17860,11 +17860,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 20.2,
-    "likelihood": 2
+    "percent": 19.9,
+    "likelihood": 1
    },
    "night_after": {
-    "percent": 21.5,
+    "percent": 21.0,
     "likelihood": 2
    },
    "calibrating": false,
@@ -17881,7 +17881,7 @@
    "pos": "DEF",
    "price": 4.2,
    "cost_change_event": 0,
-   "progress_now": 6.6,
+   "progress_now": 6.7,
    "tonight": {
     "percent": 7.0,
     "likelihood": 1
@@ -17935,17 +17935,17 @@
    "pos": "DEF",
    "price": 4.4,
    "cost_change_event": 0,
-   "progress_now": -54.9,
+   "progress_now": -54.8,
    "tonight": {
     "percent": -55.0,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -57.8,
+    "percent": -57.2,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -60.5,
+    "percent": -59.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -18022,11 +18022,11 @@
     "likelihood": 3
    },
    "next_night": {
-    "percent": 56.0,
+    "percent": 55.9,
     "likelihood": 3
    },
    "night_after": {
-    "percent": 58.6,
+    "percent": 58.4,
     "likelihood": 3
    },
    "calibrating": false,
@@ -18103,11 +18103,11 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -22.8,
+    "percent": -22.7,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -26.1,
+    "percent": -26.0,
     "likelihood": -2
    },
    "calibrating": false,
@@ -18134,7 +18134,7 @@
     "likelihood": 1
    },
    "night_after": {
-    "percent": 0.5,
+    "percent": 0.6,
     "likelihood": 1
    },
    "calibrating": false,
@@ -18184,11 +18184,11 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 6.0,
+    "percent": 5.9,
     "likelihood": 1
    },
    "night_after": {
-    "percent": 6.8,
+    "percent": 6.5,
     "likelihood": 1
    },
    "calibrating": false,
@@ -18261,15 +18261,15 @@
    "cost_change_event": 0,
    "progress_now": -32.9,
    "tonight": {
-    "percent": -33.3,
+    "percent": -33.1,
     "likelihood": -2
    },
    "next_night": {
-    "percent": -38.8,
+    "percent": -37.0,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -44.3,
+    "percent": -40.9,
     "likelihood": -3
    },
    "calibrating": false,
@@ -18288,15 +18288,15 @@
    "cost_change_event": 0,
    "progress_now": -48.5,
    "tonight": {
-    "percent": -48.6,
+    "percent": -48.8,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -49.9,
+    "percent": -52.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -51.2,
+    "percent": -56.5,
     "likelihood": -3
    },
    "calibrating": false,
@@ -18315,15 +18315,15 @@
    "cost_change_event": 0,
    "progress_now": -53.3,
    "tonight": {
-    "percent": -56.3,
+    "percent": -55.9,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -98.9,
+    "percent": -98.5,
     "likelihood": -4
    },
    "night_after": {
-    "percent": -141.5,
+    "percent": -141.2,
     "likelihood": -5
    },
    "calibrating": false,
@@ -18340,17 +18340,17 @@
    "pos": "MID",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": -41.2,
+   "progress_now": -41.1,
    "tonight": {
-    "percent": -41.3,
+    "percent": -41.1,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -42.4,
+    "percent": -41.1,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -43.6,
+    "percent": -41.1,
     "likelihood": -3
    },
    "calibrating": false,
@@ -18373,11 +18373,11 @@
     "likelihood": -2
    },
    "next_night": {
-    "percent": -28.5,
+    "percent": -28.3,
     "likelihood": -2
    },
    "night_after": {
-    "percent": -30.9,
+    "percent": -30.5,
     "likelihood": -2
    },
    "calibrating": false,
@@ -18396,16 +18396,16 @@
    "cost_change_event": 0,
    "progress_now": -1.2,
    "tonight": {
-    "percent": -1.1,
+    "percent": -1.3,
     "likelihood": -1
    },
    "next_night": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": -2.3,
+    "likelihood": -1
    },
    "night_after": {
-    "percent": 0.1,
-    "likelihood": 1
+    "percent": -3.4,
+    "likelihood": -1
    },
    "calibrating": false,
    "locked_until": null,
@@ -18427,12 +18427,12 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": 0.1,
+    "likelihood": 1
    },
    "night_after": {
-    "percent": 0.0,
-    "likelihood": 0
+    "percent": 0.1,
+    "likelihood": 1
    },
    "calibrating": false,
    "locked_until": null,
@@ -18504,15 +18504,15 @@
    "cost_change_event": 0,
    "progress_now": -56.0,
    "tonight": {
-    "percent": -56.2,
+    "percent": -56.3,
     "likelihood": -3
    },
    "next_night": {
-    "percent": -59.3,
+    "percent": -60.7,
     "likelihood": -3
    },
    "night_after": {
-    "percent": -62.4,
+    "percent": -65.1,
     "likelihood": -3
    },
    "calibrating": false,
