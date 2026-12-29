@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-29 11:11",
+ "generated_utc": "2026-12-29 18:54",
  "team_id": "2507254",
- "picks_from_gameweek": 17,
- "current_event": 17,
- "next_deadline": "2026-12-29T18:00:00Z",
+ "picks_from_gameweek": 18,
+ "current_event": 18,
+ "next_deadline": "2027-01-01T18:30:00Z",
  "bank": 15.4,
  "bank_base_from_picks": 15.4,
- "gw_transfers_made": 5,
- "gw_transfer_cost": 16,
+ "gw_transfers_made": 0,
+ "gw_transfer_cost": 0,
  "transfers_after_base_gw": [],
  "players": [
   {
