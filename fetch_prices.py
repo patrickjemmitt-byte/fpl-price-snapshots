@@ -139,6 +139,15 @@ def write_outputs(players, now):
 def main():
     boot = fetch()
     players = build(boot)
+    real = sum(1 for p in players if (p.get("tonight") or {}).get("percent"))
+    calibrating = sum(1 for p in players if p.get("calibrating"))
+    if real < 50 or calibrating > len(players) / 2:
+        print(
+            "ERROR: feed looks unhealthy (%d real projections, %d calibrating)"
+            % (real, calibrating),
+            file=sys.stderr,
+        )
+        sys.exit(1)
     if not any(p.get("tonight") for p in players):
         print("ERROR: no price_change_projections found in feed", file=sys.stderr)
         sys.exit(1)
