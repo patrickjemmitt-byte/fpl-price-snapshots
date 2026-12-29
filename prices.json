@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29 22:44",
+ "generated_utc": "2026-12-29 22:45",
  "players": [
   {
    "name": "Raya",
@@ -796,8 +796,8 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -4.3,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "night_after": {
     "percent": 0.1,
@@ -1575,8 +1575,8 @@
    "cost_change_event": 0,
    "progress_now": 0.0,
    "tonight": {
-    "percent": -0.1,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "next_night": {
     "percent": -1.6,
@@ -4057,7 +4057,7 @@
    "pos": "FWD",
    "price": 4.9,
    "cost_change_event": 0,
-   "progress_now": -39.4,
+   "progress_now": -39.2,
    "tonight": {
     "percent": -38.9,
     "likelihood": -2
@@ -5380,7 +5380,7 @@
    "pos": "MID",
    "price": 4.7,
    "cost_change_event": 0,
-   "progress_now": -10.0,
+   "progress_now": -9.8,
    "tonight": {
     "percent": -10.2,
     "likelihood": -1
@@ -5785,7 +5785,7 @@
    "pos": "MID",
    "price": 4.7,
    "cost_change_event": 0,
-   "progress_now": -88.3,
+   "progress_now": -88.4,
    "tonight": {
     "percent": -88.4,
     "likelihood": -3
@@ -6736,12 +6736,12 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": 0.1,
-    "likelihood": 1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "night_after": {
-    "percent": 0.1,
-    "likelihood": 1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -7731,16 +7731,16 @@
    "cost_change_event": 0,
    "progress_now": 0.0,
    "tonight": {
-    "percent": -17.5,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "next_night": {
-    "percent": -21.7,
-    "likelihood": -2
+    "percent": 0.0,
+    "likelihood": 0
    },
    "night_after": {
-    "percent": -25.9,
-    "likelihood": -2
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": true,
    "locked_until": "2027-01-06T22:30:07.010704Z",
@@ -7820,8 +7820,8 @@
     "likelihood": 0
    },
    "night_after": {
-    "percent": 0.1,
-    "likelihood": 1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -7897,12 +7897,12 @@
     "likelihood": -1
    },
    "next_night": {
-    "percent": -8.4,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "night_after": {
-    "percent": -8.4,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -8107,7 +8107,7 @@
    "pos": "GKP",
    "price": 3.9,
    "cost_change_event": 0,
-   "progress_now": -20.8,
+   "progress_now": -20.9,
    "tonight": {
     "percent": -21.0,
     "likelihood": -2
@@ -8950,12 +8950,12 @@
     "likelihood": 0
    },
    "next_night": {
-    "percent": -2.3,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "night_after": {
-    "percent": -10.7,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -10591,7 +10591,7 @@
    "pos": "MID",
    "price": 5.3,
    "cost_change_event": 0,
-   "progress_now": -13.7,
+   "progress_now": -13.5,
    "tonight": {
     "percent": -13.5,
     "likelihood": -1
@@ -10807,7 +10807,7 @@
    "pos": "MID",
    "price": 5.1,
    "cost_change_event": 0,
-   "progress_now": -70.9,
+   "progress_now": -71.0,
    "tonight": {
     "percent": -71.4,
     "likelihood": -3
@@ -12275,8 +12275,8 @@
     "likelihood": -1
    },
    "night_after": {
-    "percent": 0.1,
-    "likelihood": 1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -14003,8 +14003,8 @@
     "likelihood": 0
    },
    "night_after": {
-    "percent": 0.1,
-    "likelihood": 1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "calibrating": false,
    "locked_until": null,
@@ -16429,8 +16429,8 @@
     "likelihood": 1
    },
    "next_night": {
-    "percent": -1.6,
-    "likelihood": -1
+    "percent": 0.0,
+    "likelihood": 0
    },
    "night_after": {
     "percent": -1.8,

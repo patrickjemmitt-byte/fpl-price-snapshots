@@ -1,10 +1,12 @@
 # FPL price change projections
 
-Generated: 2026-12-29 22:44 UTC
+Generated: 2026-12-29 22:45 UTC
 
 Source: official FPL bootstrap-static feed. Tonight means the next 00:00 UK price change.
 Percent is projected progress (100 or more means a move is expected). L is the likelihood score, -5 to +5.
 A projection can reverse before the update if transfers change.
+
+WARNING: some players are flagged as calibrating. Treat projections with caution.
 
 ## Expected to rise tonight (100% or more)
 
