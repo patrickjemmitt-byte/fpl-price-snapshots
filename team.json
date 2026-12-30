@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29 22:45",
+ "generated_utc": "2026-12-30 00:00",
  "team_id": "2507254",
  "picks_from_gameweek": 18,
  "current_event": 18,
@@ -32,7 +32,7 @@
    "name": "De Cuyper",
    "team": "BHA",
    "pos": "DEF",
-   "price": 5.8,
+   "price": 5.9,
    "purchase": 5.0,
    "selling": 5.4,
    "purchase_source": "transfer"
@@ -68,7 +68,7 @@
    "name": "Vuskovic",
    "team": "BHA",
    "pos": "DEF",
-   "price": 5.6,
+   "price": 5.7,
    "purchase": 5.4,
    "selling": 5.5,
    "purchase_source": "transfer"
@@ -113,7 +113,7 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 8.1,
+   "price": 8.0,
    "purchase": 7.2,
    "selling": 7.6,
    "purchase_source": "transfer"
@@ -122,9 +122,9 @@
    "name": "Calvert-Lewin",
    "team": "LEE",
    "pos": "FWD",
-   "price": 6.5,
+   "price": 6.6,
    "purchase": 6.4,
-   "selling": 6.4,
+   "selling": 6.5,
    "purchase_source": "transfer"
   },
   {
@@ -140,7 +140,7 @@
    "name": "Thiago",
    "team": "BRE",
    "pos": "FWD",
-   "price": 7.9,
+   "price": 8.0,
    "purchase": 7.7,
    "selling": 7.8,
    "purchase_source": "transfer"
