@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31 23:18",
+ "generated_utc": "2027-01-01 02:52",
  "team_id": "2507254",
  "picks_from_gameweek": 18,
  "current_event": 18,
@@ -50,16 +50,16 @@
    "name": "Jacquet",
    "team": "LIV",
    "pos": "DEF",
-   "price": 5.3,
+   "price": 5.4,
    "purchase": 5.0,
-   "selling": 5.1,
+   "selling": 5.2,
    "purchase_source": "transfer"
   },
   {
    "name": "Muharemović",
    "team": "LEE",
    "pos": "DEF",
-   "price": 5.5,
+   "price": 5.6,
    "purchase": 5.1,
    "selling": 5.3,
    "purchase_source": "transfer"
@@ -113,7 +113,7 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 8.0,
+   "price": 8.1,
    "purchase": 7.2,
    "selling": 7.6,
    "purchase_source": "transfer"
