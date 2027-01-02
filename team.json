@@ -1,13 +1,13 @@
 {
- "generated_utc": "2027-01-01 18:27",
+ "generated_utc": "2027-01-02 00:00",
  "team_id": "2507254",
- "picks_from_gameweek": 18,
- "current_event": 18,
- "next_deadline": "2027-01-01T18:30:00Z",
- "bank": 15.4,
- "bank_base_from_picks": 15.4,
- "gw_transfers_made": 0,
- "gw_transfer_cost": 0,
+ "picks_from_gameweek": 19,
+ "current_event": 19,
+ "next_deadline": "2027-01-05T18:00:00Z",
+ "bank": 13.2,
+ "bank_base_from_picks": 13.2,
+ "gw_transfers_made": 3,
+ "gw_transfer_cost": 4,
  "transfers_after_base_gw": [],
  "players": [
   {
@@ -38,12 +38,12 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Hill",
-   "team": "BOU",
+   "name": "Elvedi",
+   "team": "LEE",
    "pos": "DEF",
-   "price": 6.0,
-   "purchase": 5.8,
-   "selling": 5.9,
+   "price": 4.6,
+   "purchase": 4.5,
+   "selling": 4.5,
    "purchase_source": "transfer"
   },
   {
@@ -74,15 +74,6 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "Alysson",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 5.1,
-   "purchase": 5.0,
-   "selling": 5.0,
-   "purchase_source": "transfer"
-  },
-  {
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
@@ -101,21 +92,30 @@
    "purchase_source": "transfer"
   },
   {
-   "name": "O.Dango",
-   "team": "BRE",
+   "name": "Rogers",
+   "team": "CHE",
    "pos": "MID",
-   "price": 6.4,
-   "purchase": 6.2,
-   "selling": 6.3,
+   "price": 8.2,
+   "purchase": 8.1,
+   "selling": 8.1,
    "purchase_source": "transfer"
   },
   {
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 8.1,
+   "price": 8.2,
    "purchase": 7.2,
-   "selling": 7.6,
+   "selling": 7.7,
+   "purchase_source": "transfer"
+  },
+  {
+   "name": "Ødegaard",
+   "team": "ARS",
+   "pos": "MID",
+   "price": 6.9,
+   "purchase": 6.8,
+   "selling": 6.8,
    "purchase_source": "transfer"
   },
   {
@@ -131,9 +131,9 @@
    "name": "João Pedro",
    "team": "CHE",
    "pos": "FWD",
-   "price": 7.8,
+   "price": 7.9,
    "purchase": 7.5,
-   "selling": 7.6,
+   "selling": 7.7,
    "purchase_source": "transfer"
   },
   {
